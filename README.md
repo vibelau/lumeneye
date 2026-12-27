@@ -8,7 +8,7 @@
 
 ## 试着离开屏幕 35 秒
 
-打开网页，点「体验 35 秒」。先抬头看向远方，听到轻响后慢慢眨眼，再看看指尖，最后把目光放回远处。想换一种声音，可以先去[自然声景](https://vibelau.github.io/lumeneye/#listen)选海浪、细雨或树梢的风。
+打开网页，点「体验 35 秒」。先抬头看向远方，听到轻响后慢慢眨眼，再看看指尖，最后把目光放回远处。选一张照片，声景也会跟着换。也可以先试听[文迪卡里的潮声](https://vibelau.github.io/lumeneye/?sound=shore#listen)、[阿尔坎塔拉河的溪水](https://vibelau.github.io/lumeneye/?sound=brook#listen)或[陶尔米纳的夜雨](https://vibelau.github.io/lumeneye/?sound=window#listen)，再点「在这里休息 35 秒」。
 
 网页可在电脑和手机上使用。无需登录、摄像头或麦克风。网页中的 AI 等候为模拟演示。
 
@@ -27,7 +27,7 @@ Mac 版正在开发中，适用于 macOS 14 及以上版本，支持 Apple Silic
 
 ## English
 
-LumenEye is a Mac menu bar app that finds moments to rest your eyes while you wait for an AI reply or a build to finish. [Try a 35-second guided break](https://vibelau.github.io/lumeneye/?lang=en) or [listen to field recordings](https://vibelau.github.io/lumeneye/?lang=en#listen). The web demo simulates task events and needs no camera, microphone or sign-in. The Mac app is still in development.
+LumenEye is a Mac menu bar app that finds moments to rest your eyes while you wait for an AI reply or a build to finish. [Try a 35-second guided break](https://vibelau.github.io/lumeneye/?lang=en) or [listen to field recordings](https://vibelau.github.io/lumeneye/?lang=en#listen). Choose a view to pair a Sicilian landscape with a field recording from around the world. The web demo simulates task events and needs no camera, microphone or sign-in. The Mac app is still in development.
 
 ## 摄影与录音 · Credits
 

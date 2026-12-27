@@ -21,9 +21,9 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="mark.svg">
 <link rel="preload" as="image" href="media/IsolaBella.jpg" fetchpriority="high">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script src="waveforms.js" defer></script>
-<script src="main.js" defer></script>
+<script src="main.js?v=2" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="sheet" aria-hidden="true">
@@ -56,9 +56,7 @@
 <main>
 <section class="hero" id="home" aria-labelledby="title">
   <div class="land" aria-hidden="true">
-    <img class="landscape current" src="media/IsolaBella.jpg" alt="" fetchpriority="high">
-    <img class="landscape" src="media/Zingaro.jpg" alt="" decoding="async">
-    <img class="landscape" src="media/Hillside.jpg" alt="" decoding="async">
+    <div class="landscape scene-photo"></div>
   </div>
   <header class="frame head">
     <a class="brand" href="#home" aria-label="LumenEye"><svg><use href="#orbit"/></svg>LumenEye</a>
@@ -78,7 +76,7 @@
     <div class="lead">
       <div class="tag"><svg><use href="#waves"/></svg><span data-en="A native Mac break reminder">macOS 原生休息提醒</span></div>
       <h1 id="title"><span data-en="A sea breeze">给眼睛一点</span><br><em data-en="for your eyes.">西西里海风。</em></h1>
-      <p><span data-en="While AI works, step away from your Mac.">在输入停顿、等待 AI 回复的间隙，</span><br><span data-en="Hear the waves. Look into the distance.">听听海浪，把目光交给远方。</span></p>
+      <p><span data-en="While AI works, step away from your Mac.">在输入停顿、等待 AI 回复的间隙，</span><br><span id="listen-invite" data-en="Hear the waves. Look into the distance.">听听海浪，把目光交给远方。</span></p>
       <div class="calls">
         <button class="cta" data-practice="quick"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Try 35 seconds">体验 35 秒</span></button>
         <a class="demo-start" href="#listen"><span class="play"><svg aria-hidden="true"><use href="#headphones"/></svg></span><span data-en="Listen">试听声景</span></a>
@@ -99,7 +97,7 @@
             <button data-practice="away"><svg><use href="#play"/></svg><span data-en="Start break">立即休息</span></button>
           </div>
           <div class="line"></div>
-          <div class="pop-fine"><span data-en="Short break  ·  20 sec">短休息　·　20 秒</span><span data-en="Zingaro Bay">津加罗海湾</span></div>
+          <div class="pop-fine"><span data-en="Short break  ·  20 sec">短休息　·　20 秒</span><span id="menu-place">津加罗海湾</span></div>
         </div>
         <div class="pop-list">
           <div class="pop-title"><span data-en="Take a break">休息方式</span><button data-practice="ai"><svg><use href="#headphones"/></svg><span data-en="AI wait">离屏等候</span></button></div>
@@ -112,11 +110,7 @@
   </div>
   <div class="frame hero-foot">
     <div class="places">
-      <div class="thumbs" role="group" aria-label="切换西西里风景" data-label="Change the Sicilian view">
-        <button aria-pressed="true" aria-label="贝拉岛" data-label="Isola Bella"><img alt="" src="media/IsolaBella.jpg"></button>
-        <button aria-pressed="false" aria-label="津加罗海湾" data-label="Zingaro Bay"><img alt="" src="media/Zingaro.jpg"></button>
-        <button aria-pressed="false" aria-label="西西里海边草坡" data-label="Coastal hillside"><img alt="" src="media/Hillside.jpg"></button>
-      </div>
+      <div class="thumbs" role="group" aria-label="切换风景和对应的自然声" data-label="Choose a scene and its sound"></div>
       <div class="location"><svg><use href="#pin"/></svg><span id="place" aria-live="polite">贝拉岛，西西里</span></div>
     </div>
     <button class="ambient" data-sound><span class="signal" aria-hidden="true"></span><span id="ambient-label">聆听海浪</span></button>
@@ -157,11 +151,16 @@
     </figure>
   </div>
 </section>
-<section id="listen" class="listen section">
+<section id="listen" class="listen section" aria-label="九种自然声景" data-label="Nine nature soundscapes">
+  <div class="listen-photo scene-photo" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="tag"><svg><use href="#headphones"/></svg><span data-en="Nine field recordings">九种自然实录</span></div>
-    <h2 data-en="What does a break sound like?">听，风吹过树梢。</h2>
-    <p data-en="From water rolling over sand to a thrush in the woods. Choose a sound to bring along. All nine play offline on your Mac.">从沙岸的潮声，到树林里的鸟鸣。选一种声音陪你休息，九段录音在 Mac 上都能离线播放。</p>
+    <div class="scene-info">
+      <div aria-live="polite" aria-atomic="true">
+        <div class="tag"><svg aria-hidden="true"><use href="#pin"/></svg><span id="scene-place">贝拉岛，西西里</span></div>
+        <h2 id="scene-line">海浪轻拍礁石。</h2>
+      </div>
+      <button class="scene-start" data-practice="quick"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Take 35 seconds">在这里休息 35 秒</span></button>
+    </div>
     <div class="studio">
       <div class="track-controls">
         <button class="round" data-sound aria-label="播放或暂停" data-label="Play or pause" aria-pressed="false"><svg><use href="#play"/></svg></button>
@@ -225,12 +224,10 @@
 <dialog class="panel" id="credits" aria-labelledby="credits-title">
   <button class="close" data-close aria-label="关闭" data-label="Close"><svg><use href="#close"/></svg></button>
   <h2 id="credits-title" data-en="Photography & sound">摄影与声音来源</h2>
-  <p data-en="Three scenes from Sicily, shared under the Unsplash License.">三幅西西里风景摄影，依 Unsplash 许可使用。</p>
-  <a href="https://unsplash.com/photos/coastal-landscape-with-rocky-islands-and-blue-sea-e9aNIqqYrjs" target="_blank" rel="noopener">Isola Bella · Julian Henke</a>
-  <a href="https://unsplash.com/photos/aerial-view-of-bay-Mz6T330_NTg" target="_blank" rel="noopener">Zingaro · Diego Gennaro</a>
-  <a href="https://unsplash.com/photos/an-old-castle-on-a-hill-overlooking-the-ocean-GeaifcC20To" target="_blank" rel="noopener">Sicilia · Erik Karits</a>
-  <p data-en="Field recordings from around the world are licensed under CC BY 4.0 or CC0. The Sicilian landscapes refer to the photographs.">自然录音采自世界各地，采用 CC BY 4.0 或 CC0 许可。西西里是照片拍摄地。</p>
+  <p data-en="Eleven photographs from Sicily, sourced from Unsplash and Wikimedia Commons. The scenery is paired with recordings made around the world.">十一张西西里实景摄影选自 Unsplash 和维基共享资源。画面配以世界各地的自然录音。</p>
+  <div class="photo-credit"><span id="credit-place"></span><strong id="credit-name"></strong><a id="credit-source" target="_blank" rel="noopener" data-en="Original photograph">查看原作</a></div>
   <a href="media/Photography.txt" target="_blank" rel="noopener" data-en="Photography credits &amp; license">摄影作者与授权详情</a>
+  <p data-en="Recordings are licensed under CC BY 4.0 or CC0.">自然录音采用 CC BY 4.0 或 CC0 许可。</p>
   <a href="media/FieldRecordings.txt" target="_blank" rel="noopener" data-en="Recording credits, edits & licenses">录音作者、制作和授权详情</a>
 </dialog>
 <dialog class="panel" id="privacy" aria-labelledby="privacy-title">
@@ -240,7 +237,7 @@
   <p data-en="The app saves break history on your Mac. Calendar, camera and task integrations are optional. The AI connection cannot approve actions on your behalf.">应用将休息记录保存在 Mac 本机。日历、相机和任务连接都由你选择是否开启。AI 连接工具不能替你批准任何操作。</p>
 </dialog>
 <dialog id="practice" aria-labelledby="prompt">
-  <div class="practice-photo"></div>
+  <div class="practice-photo scene-photo"></div>
   <div class="practice-top">
     <a class="brand" href="#home" data-close><svg><use href="#orbit"/></svg>LumenEye</a>
     <button class="close" data-close aria-label="结束体验" data-label="End demo"><svg><use href="#close"/></svg></button>

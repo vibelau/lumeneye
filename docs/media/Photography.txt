@@ -12,5 +12,56 @@ Hillside.jpg — Erik Karits
 https://unsplash.com/photos/an-old-castle-on-a-hill-overlooking-the-ocean-GeaifcC20To
 https://images.unsplash.com/photo-1639431028429-4ffa9e85f59d?w=2700&q=90&fm=jpg&fit=max
 
-These photographs are bundled for offline use under the Unsplash License.
+Sunset.jpg — Giuseppe Famiani
+Low sun over rolling hills, Sicily
+https://unsplash.com/photos/a-landscape-with-hills-and-a-sunset-3j2vvufNt2s
+https://images.unsplash.com/photo-1670447623009-a71c4ada2fbf?w=2400&q=88&fm=jpg&fit=max
+
+The four images above are used under the Unsplash License.
 https://unsplash.com/license
+
+Photographs from Wikimedia Commons
+----------------------------------
+The credits below cover the scene images and their respective thumbnails.
+The photographs retain their individual licenses. Their original colors
+and framing are preserved in the files supplied by the image providers.
+The site scales and crops photos to fit the screen and displays interface
+shading over them. For CC BY-SA photographs these displays of the photos
+are offered under their respective licenses. No endorsement is implied.
+
+Vendicari.jpg — Ugeorge
+Spiaggia Vendicari.jpg
+https://commons.wikimedia.org/wiki/File:Spiaggia_Vendicari.jpg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+
+Alcantara.jpg — Davide Mauro
+Gurne Alcantara 10.jpg
+https://commons.wikimedia.org/wiki/File:Gurne_Alcantara_10.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+MayRain.jpg — Jeanne Boleyn
+Rain in May.jpg
+https://commons.wikimedia.org/wiki/File:Rain_in_May.jpg
+Public domain
+
+Taormina.jpg — Michael E
+Taormina - Jan 2014 - 027.jpg
+https://commons.wikimedia.org/wiki/File:Taormina_-_Jan_2014_-_027.jpg
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+
+Erice.jpg — Agnieszka Kwiecień, Nova
+Borago officinalis Ogórecznik lekarski 2023-02-22 04.jpg
+https://commons.wikimedia.org/wiki/File:Borago_officinalis_Og%C3%B3recznik_lekarski_2023-02-22_04.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+Ficuzza.jpg — Esculapio
+Quercus gussonei Ficuzza 0042.JPG
+https://commons.wikimedia.org/wiki/File:Quercus_gussonei_Ficuzza_0042.JPG
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+
+Mangalaviti.jpg — Davide Mauro
+Bosco di Mangalaviti 07.jpg
+https://commons.wikimedia.org/wiki/File:Bosco_di_Mangalaviti_07.jpg
+CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+
+Sound pairings are illustrative. See FieldRecordings.txt for the sources and locations of the audio.
