@@ -1,0 +1,13 @@
+.DS_Store
+._*
+.env*
+*.app/
+*.dmg
+*.zip
+*.pkg
+*.mobileprovision
+*.pem
+*.p12
+*.key
+.openai/
+downloads/

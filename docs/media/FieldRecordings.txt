@@ -1,0 +1,62 @@
+LumenEye • Field recordings
+
+Waves — “oceanwavescrushing.wav” by Luftrum, Kalundborg Fjord, Denmark.
+https://freesound.org/people/Luftrum/sounds/48412/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Rain — “rain ambience” by alex36917.
+https://freesound.org/people/alex36917/sounds/524605/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Wind — “Wind blowing in a field in Texas, USA” by felix.blume.
+https://freesound.org/people/felix.blume/sounds/217506/
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Source edits by Porrumentzio via Blanket
+https://github.com/rafaelmardojai/blanket/blob/master/SOUNDS_LICENSING.md
+LumenEye edits: excerpts, stereo filtering, gentle level shaping, crossfades,
+loudness matching, and AAC-LC encoding. No endorsement implied.
+
+Additional field recordings • CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Sandy shore
+SamsterBirdies — Calm ocean waves, Whidbey Island, Washington (ocean.mp3)
+https://freesound.org/people/SamsterBirdies/sounds/578524/
+loganzsound — Distant Beach Waves Loop, Tybee Island (surf.mp3)
+https://freesound.org/people/loganzsound/sounds/886409/
+
+Brook
+gluckose — stream2.wav (stream.ogg via Blanket)
+https://freesound.org/people/gluckose/sounds/333987/
+Background leaves by Anya_Media (treetops.mp3, listed below).
+
+Window rain
+nicoproson — RAIN on glass window.wav (window.mp3)
+https://freesound.org/people/nicoproson/sounds/648529/
+Background rain by felix.blume (leaf.mp3, listed below).
+
+Rain on leaves
+felix.blume — Rain under a tree, Amazon rainforest (leaf.mp3)
+https://freesound.org/people/felix.blume/sounds/673951/
+
+Treetops
+Anya_Media — Forest, close up of trees rustling in the wind.wav (treetops.mp3)
+https://freesound.org/people/Anya_Media/sounds/523389/
+kyles — wind through aspens leafy3.flac (aspen.mp3)
+https://freesound.org/people/kyles/sounds/637993/
+
+Birdsong
+Anya_Media — Forest, quiet, birdsong and distant trees in wind (woodland.mp3)
+https://freesound.org/people/Anya_Media/sounds/523386/
+kvgarlic — Wood thrush in Shawnee Forest, May 27, 2012 (birds.ogg, Blanket edit by Porrumentzio)
+https://freesound.org/people/kvgarlic/sounds/156826/
+
+Source files are Freesound public high-quality MP3 previews and the two
+indicated Ogg files from Blanket. LumenEye edits include excerpt selection,
+layering, stereo EQ, gain shaping, five-second loop crossfades and level
+matching. The edited stereo mixes are distributed as 44.1 kHz AAC-LC (192 kb/s target).
+Locations describe individual recordings. Some mixes combine locations.
