@@ -1,8 +1,8 @@
 # LumenEye
 
-给眼睛一点西西里海风。等 AI 回复、代码编译或写完一句话时，让目光离开屏幕一会儿。
+LumenEye 是一款 Mac 菜单栏休息提醒应用。把等 AI 回复、等编译或写完一句话的间隙，留给眼睛。
 
-**[体验 35 秒休息](https://vibelau.github.io/lumeneye/)**　·　[听九段自然声景](https://vibelau.github.io/lumeneye/#listen)　·　[English demo](https://vibelau.github.io/lumeneye/?lang=en)
+**[体验 35 秒休息](https://vibelau.github.io/lumeneye/)**　·　[听九段自然声景](https://vibelau.github.io/lumeneye/#listen)　·　[English demo](https://vibelau.github.io/lumeneye/en/)
 
 [![西西里贝拉岛海岸与 LumenEye 菜单栏。点击进入网页体验。](docs/media/preview.jpg)](https://vibelau.github.io/lumeneye/)
 
@@ -27,7 +27,9 @@ Mac 版正在开发中，适用于 macOS 14 及以上版本，支持 Apple Silic
 
 ## English
 
-LumenEye is a Mac menu bar app that finds moments to rest your eyes while you wait for an AI reply or a build to finish. [Try a 35-second guided break](https://vibelau.github.io/lumeneye/?lang=en) or [listen to field recordings](https://vibelau.github.io/lumeneye/?lang=en#listen). Choose a view to pair a Sicilian landscape with a field recording from around the world. The web demo simulates task events and needs no camera, microphone or sign-in. The Mac app is still in development.
+LumenEye is a Mac menu bar app that finds moments to rest your eyes while you wait for an AI reply or a build to finish. [Try a 35-second guided break](https://vibelau.github.io/lumeneye/en/) or [listen to field recordings](https://vibelau.github.io/lumeneye/en/#listen). Choose a view to pair a Sicilian landscape with a field recording from around the world. The web demo simulates task events and needs no camera, microphone or sign-in. The Mac app is still in development.
+
+[使用与支持](https://vibelau.github.io/lumeneye/support/) · [隐私政策](https://vibelau.github.io/lumeneye/privacy/) · [Support](https://vibelau.github.io/lumeneye/en/support/) · [Privacy](https://vibelau.github.io/lumeneye/en/privacy/)
 
 ## 摄影与录音 · Credits
 

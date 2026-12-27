@@ -74,7 +74,7 @@ h1 em{font-style:normal;color:#ffe783}
 .selected{line-height:1;padding:.29em .57em;gap:.32em;border-radius:.46em;background:#11273250;font-variant-numeric:tabular-nums}
 .selected::after{content:"";width:20px;height:10px;position:absolute;bottom:-.9em;background:#135553;transform:translateX(-50%);left:28%;clip-path:polygon(50% 0,100% 100%,0 100%)}
 .popover{box-shadow:0 34px 70px -15px #00141fb0,0 13px 48px #00293930,inset 0 1px 1px #ffffff25;border-radius:1.46em;overflow:hidden;outline:1px solid #fff6;background:linear-gradient(146deg,#0d2e37,#0a2028 80%);color:var(--white)}
-.pop-head{padding:1.18em var(--pd) .75em;background:linear-gradient(180deg,#00192280,transparent 35%,#0c2834a1 68%,#0c2831 100%),var(--menu-scene,url("media/Zingaro.jpg")) var(--scene-focus,center 47%)/cover}
+.pop-head{padding:1.18em var(--pd) .75em;background:linear-gradient(180deg,#00192280,transparent 35%,#0c2834a1 68%,#0c2831 100%),var(--menu-scene,url("media/IsolaBella.jpg")) var(--scene-focus,center 47%)/cover}
 .pop-logo{gap:.5em;font-size:1em;font-weight:620;letter-spacing:-.02em}
 .pop-logo>svg{width:1.55em;height:1.55em}
 .pop-logo button{margin-left:auto;display:grid;place-items:center;width:2em;height:2em}
@@ -201,7 +201,7 @@ summary{list-style:none;padding:21px 0;font-size:1.125rem}
 footer{background:#092e35;color:#dae5dd}
 footer .frame{gap:34px;padding:38px 0;font-size:.88rem}
 footer .brand{margin-right:auto;font-size:1.35rem}
-footer button:hover,.panel a:not(.cta):hover{opacity:.75}
+footer a:hover,footer button:hover,.panel a:not(.cta):hover{opacity:.75}
 dialog{color:var(--deep);border:0;padding:0;max-height:90svh}
 dialog::backdrop{background:#001923a6;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 html:has(dialog[open]){overflow:hidden}
@@ -427,3 +427,20 @@ html[lang="en"] nav{gap:2vw}
  html,.thumbs{scroll-behavior:auto}
  *,*::after,*::before{animation:none!important;transition:none!important}
 }
+
+/* Standalone help and privacy pages */
+.guide header,.guide main{width:min(960px,90%);margin:auto}
+.guide header,.guide .wordmark{display:flex;align-items:center;gap:10px}
+.guide header{justify-content:space-between;padding:24px 0}
+.guide .wordmark{font-size:21px;font-weight:650}
+.guide .wordmark img{width:29px}
+.guide .panorama{position:relative;isolation:isolate;overflow:hidden;border-radius:22px;background:var(--deep)}
+.guide .panorama img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:center 59%;opacity:.64;z-index:-1}
+.guide h1{font:600 clamp(32px,5vw,52px)/1.16 var(--type);padding:95px 6% 30px;color:white;letter-spacing:-.025em;background:linear-gradient(transparent,#0029349c)}
+.guide article{max-width:700px;margin:24px auto 64px}
+.guide .note{font-size:14px;color:#496662}
+.guide section{margin:38px 0}
+.guide section h2{font:600 clamp(20px,3vw,25px)/1.38 var(--type);margin:0 0 9px;letter-spacing:0}
+.guide section p{color:#304e4a;line-height:1.85;overflow-wrap:anywhere}
+.guide .resources{display:flex;gap:12px 24px;flex-wrap:wrap;border-top:1px solid #c5d6cf;padding:24px 0}
+.guide article a{color:#12625a;text-decoration:underline;text-underline-offset:4px}

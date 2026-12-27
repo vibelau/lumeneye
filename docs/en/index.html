@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<meta content="light" name="color-scheme"/>
+<meta content="#103b48" name="theme-color"/>
+<title>LumenEye for Mac | Eye break reminders while AI works</title>
+<meta name="description" content="LumenEye is a Mac menu bar app that times eye breaks around typing pauses and AI tasks. Try a 35-second guided break with Sicilian views and nine nature sounds.">
+<link rel="canonical" href="https://vibelau.github.io/lumeneye/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://vibelau.github.io/lumeneye/">
+<link rel="alternate" hreflang="en" href="https://vibelau.github.io/lumeneye/en/">
+<link rel="alternate" hreflang="x-default" href="https://vibelau.github.io/lumeneye/">
+<meta property="og:site_name" content="LumenEye">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vibelau.github.io/lumeneye/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="LumenEye for Mac | Eye break reminders while AI works">
+<meta property="og:description" content="LumenEye is a Mac menu bar app that times eye breaks around typing pauses and AI tasks. Try a 35-second guided break with Sicilian views and nine nature sounds.">
+<meta property="og:image" content="https://vibelau.github.io/lumeneye/media/preview.jpg">
+<meta property="og:image:alt" content="Isola Bella and the LumenEye menu bar">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://vibelau.github.io/lumeneye/#site",
+      "name": "LumenEye for Mac",
+      "url": "https://vibelau.github.io/lumeneye/",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://vibelau.github.io/lumeneye/#mac",
+      "name": "LumenEye",
+      "alternateName": "LumenEye for Mac",
+      "url": "https://vibelau.github.io/lumeneye/en/",
+      "description": "LumenEye is a Mac menu bar app that times eye breaks around typing pauses and AI tasks. Try a 35-second guided break with Sicilian views and nine nature sounds.",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "macOS 14+",
+      "processorRequirements": "Apple silicon or Intel",
+      "image": "https://vibelau.github.io/lumeneye/media/preview.jpg",
+      "featureList": [
+        "AI wait",
+        "Coding breaks",
+        "Natural pauses",
+        "Classic timer",
+        "Offline nature recordings"
+      ],
+      "sameAs": "https://github.com/vibelau/lumeneye",
+      "softwareHelp": {
+        "@type": "WebPage",
+        "url": "https://vibelau.github.io/lumeneye/en/support/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vibelau.github.io/lumeneye/en/#page",
+      "name": "LumenEye for Mac | Eye break reminders while AI works",
+      "url": "https://vibelau.github.io/lumeneye/en/",
+      "description": "LumenEye is a Mac menu bar app that times eye breaks around typing pauses and AI tasks. Try a 35-second guided break with Sicilian views and nine nature sounds.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://vibelau.github.io/lumeneye/#site"
+      },
+      "about": {
+        "@id": "https://vibelau.github.io/lumeneye/#mac"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vibelau.github.io/lumeneye/en/#faq",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is LumenEye for Mac?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LumenEye is a Mac menu bar app that reminds you to look away from the screen. Try a 35-second guided break while your AI tool works, wait for a pause in typing, or use a regular timer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use the soundscapes offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The Mac app includes 11 photographs of Sicily and 9 field recordings from around the world. Choose window rain to see Taormina or birdsong to see the Nebrodi forest. The web demo streams the recordings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Macs are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Mac app is designed for macOS 14 or later on Apple Silicon or Intel. While it is in development, try a guided break in your browser on a computer or phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a camera or an AI tool?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Classic and natural breaks work on their own. Camera access is optional for calibration and blink detection. Frames are processed on the Mac and never saved. This page never requests camera access."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does LumenEye know when AI is done?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Connect Codex or Claude Code in Smart Pause. A turn ending does not guarantee a successful result. A local helper reads task status and a session identifier from tool events, without storing prompts or replies. ChatGPT, Claude and Chrome detection uses an optional Accessibility helper and may miss changes. The web demo simulates the wait."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a reminder interrupt my meeting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Enable Smart Pause for calls, video playback and screen sharing. Detection depends on signals available from macOS and each app. You can also pause reminders from the menu bar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the light change through the day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose adaptive light and sound for a breezy hillside in the morning, waves at midday and soft rain at night. Optional desktop warmth adds a subtle tint without changing hardware brightness."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The browser demo is free. The Mac app is planned as a single paid download with no subscription."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<link href="../mark.svg" rel="icon"/>
+<link as="image" fetchpriority="high" href="../media/IsolaBella.jpg" rel="preload"/>
+<link href="../style.css?v=3" rel="stylesheet"/>
+<script defer="" src="../waveforms.js"></script>
+<script defer="" src="../main.js?v=3"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="sheet" xmlns="http://www.w3.org/2000/svg">
+<symbol id="orbit" viewbox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.65"><path d="M24 3.9A16.6 16.6 0 1 0 36 15"></path><path d="M10.5 19a10.6 10.6 0 0 0 15 10.3" stroke-width="3"></path></g><circle cx="31.7" cy="7.7" fill="currentColor" r="4.55" stroke="none"></circle></symbol>
+<symbol id="external" viewbox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"></path></symbol>
+<symbol id="play" viewbox="0 0 24 24"><path d="M6 4.7c0-1.2 1.3-2 2.4-1.3l12 7.3a1.5 1.5 0 0 1 0 2.6l-12 7.3A1.55 1.55 0 0 1 6 19.3Z" fill="currentColor" stroke="none"></path></symbol>
+<symbol id="pause" viewbox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke="currentColor" stroke-linecap="round" stroke-width="4.8"></path></symbol>
+<symbol id="waves" viewbox="0 0 26 24"><path d="M2 7q2.5 2.5 5.5 0t5.5 0 5.5 0T24 7M2 12q2.5 2.5 5.5 0t5.5 0 5.5 0t5.5 0M2 17q2.5 2.5 5.5 0t5.5 0 5.5 0t5.5 0"></path></symbol>
+<symbol id="speaker" viewbox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"></path></symbol>
+<symbol id="muted" viewbox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13 1 5 5m0-5-5 5"></path></symbol>
+<symbol id="sun" viewbox="0 0 24 24"><path d="M3 16h18M5 20h14M6 12a6 6 0 0 1 12 0M12 2v1M4.6 5.2l.8.9m13.2 0 .8-.9M2 11h1m18 0h1"></path></symbol>
+<symbol id="drop" viewbox="0 0 24 24"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"></path><path d="M8.5 15q0 2 2 3"></path></symbol>
+<symbol id="moon" viewbox="0 0 24 24"><path d="M10 2.6a9.6 9.6 0 1 0 11 13A10 10 0 0 1 10 2.6ZM17 2v6m-3-3h6m1 4v3m-1.5-1.5h3"></path></symbol>
+<symbol id="wind" viewbox="0 0 24 24"><path d="M3 8h8a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M5 16h9a3 3 0 1 1-3 3"></path></symbol>
+<symbol id="leaf" viewbox="0 0 24 24"><path d="M20 3c-4 2-11-1-15 6a7 7 0 0 0 10 9c6-3 5-11 5-15ZM3 22l8-9"></path></symbol>
+<symbol id="bird" viewbox="0 0 24 24"><path d="M4 17c8 1 2-9 11-12q4-1 5 3l2 1-3 1C17 20 10 21 4 17Zm3 0q4 1 8-5m-4 7-1 3M16 8h.1"></path></symbol>
+<symbol id="rain" viewbox="0 0 24 24"><path d="M5 15a4 4 0 0 1 0-8 6.5 6.5 0 0 1 12.5 0 4 4 0 1 1 1.5 8M9 14l-2 6m6-5-2 6m6-7-2 6"></path></symbol>
+<symbol id="window" viewbox="0 0 24 24"><rect height="18" rx="3" width="18" x="3" y="3"></rect><path d="M12 3v18M3 12h18M2 21h20"></path></symbol>
+<symbol id="pin" viewbox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="2.8"></circle></symbol>
+<symbol id="globe" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9.5"></circle><ellipse cx="12" cy="12" rx="4.3" ry="9.5"></ellipse><path d="M3 12h18"></path></symbol>
+<symbol id="close" viewbox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+<symbol id="bars" viewbox="0 0 24 24"><path d="M3 8.5h18M3 15.5h18"></path></symbol>
+<symbol id="plus" viewbox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></symbol>
+<symbol id="headphones" viewbox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 16q0-4 5-4v9q-5 0-5-5Zm18 0q0-4-5-4v9q5 0 5-5Z"></path></symbol>
+<symbol id="wifi" viewbox="0 0 24 24"><path d="M1 8a17 17 0 0 1 22 0M4.5 12a12 12 0 0 1 15 0M8 16a6 6 0 0 1 8 0M12 20h.1" stroke-width="2.6"></path></symbol>
+<symbol id="battery" viewbox="0 0 28 16"><rect height="12" rx="3" width="23" x="1" y="2"></rect><path d="M27 7v2"></path><rect fill="currentColor" height="7.2" rx="1" stroke="none" width="17" x="3.4" y="4.4"></rect></symbol>
+<symbol id="controls" viewbox="0 0 24 24"><rect height="7" rx="3.5" width="18" x="3" y="3"></rect><rect height="7" rx="3.5" width="18" x="3" y="14"></rect><circle cx="7" cy="6.5" fill="currentColor" r="1.9" stroke="none"></circle><circle cx="17" cy="17.5" fill="currentColor" r="1.9" stroke="none"></circle></symbol>
+</svg>
+<main>
+<section aria-labelledby="title" class="hero" id="home">
+<div aria-hidden="true" class="land">
+<div class="landscape scene-photo"></div>
+</div>
+<header class="frame head">
+<a aria-label="LumenEye" class="brand" href="#home"><svg><use href="#orbit"></use></svg>LumenEye</a>
+<nav id="navigation">
+<a href="#modes">How it works</a>
+<a href="#listen">Soundscapes</a>
+<a href="#pricing">Pricing</a>
+<a href="#faq">FAQ</a>
+</nav>
+<div class="controls">
+<a aria-label="切换至中文" href="../" id="language"><svg><use href="#globe"></use></svg><span>中文</span></a>
+<a class="repo-link" href="https://github.com/vibelau/lumeneye" rel="noopener" target="_blank">GitHub<svg aria-hidden="true"><use href="#external"></use></svg></a>
+<button aria-controls="navigation" aria-expanded="false" aria-label="Navigation" id="menu-toggle"><svg><use href="#bars"></use></svg></button>
+</div>
+</header>
+<div class="frame center">
+<div class="lead">
+<div class="tag"><svg><use href="#waves"></use></svg><span>LumenEye for Mac · Eye break reminders</span></div>
+<h1 id="title"><span>A sea breeze</span><br/><em>for your eyes.</em></h1>
+<p><span>While AI works, step away from your Mac.</span><br/><span id="listen-invite">Hear the waves. Look into the distance.</span></p>
+<div class="calls">
+<button class="cta" data-practice="quick"><svg aria-hidden="true"><use href="#play"></use></svg><span>Try 35 seconds</span></button>
+<a class="demo-start" href="#listen"><span class="play"><svg aria-hidden="true"><use href="#headphones"></use></svg></span><span>Listen</span></a>
+</div>
+<div class="requirements">Web demo　·　No camera or sign-in needed</div>
+</div>
+<div aria-label="Interactive menu bar preview" class="mac">
+<div aria-hidden="true" class="macbar">
+<svg><use href="#moon"></use></svg><span class="selected"><svg><use href="#orbit"></use></svg>20:00</span><svg><use href="#battery"></use></svg><svg><use href="#wifi"></use></svg><svg><use href="#controls"></use></svg><span>9:41</span>
+</div>
+<div class="popover">
+<div class="pop-head">
+<div class="pop-logo"><svg><use href="#orbit"></use></svg>LumenEye
+            <button aria-label="Play soundscape" class="pop-audio" data-sound=""><svg><use href="#speaker"></use></svg></button>
+</div>
+<div class="pop-timer">
+<div><span>Next break in</span><strong>20:00</strong></div>
+<button data-practice="away"><svg><use href="#play"></use></svg><span>Start break</span></button>
+</div>
+<div class="line"></div>
+<div class="pop-fine"><span>Short break  ·  20 sec</span><span id="menu-place">Isola Bella</span></div>
+</div>
+<div class="pop-list">
+<div class="pop-title"><span>Take a break</span><button data-practice="ai"><svg><use href="#headphones"></use></svg><span>AI wait</span></button></div>
+<button data-practice="away"><i><svg><use href="#sun"></use></svg></i><b>Look away</b><small>20 sec</small><svg><use href="#play"></use></svg></button>
+<button data-practice="blink"><i><svg><use href="#drop"></use></svg></i><b>Blink slowly</b><small>10 sec</small><svg><use href="#play"></use></svg></button>
+<button data-practice="rest"><i><svg><use href="#moon"></use></svg></i><b>Close your eyes</b><small>2 min</small><svg><use href="#play"></use></svg></button>
+</div>
+</div>
+</div>
+</div>
+<div class="frame hero-foot">
+<div class="places">
+<div aria-label="Choose a scene and its sound" class="thumbs" role="group"></div>
+<div class="location"><svg><use href="#pin"></use></svg><span aria-live="polite" id="place">Isola Bella, Sicily</span></div>
+</div>
+<button class="ambient" data-sound=""><span aria-hidden="true" class="signal"></span><span id="ambient-label">Play waves</span></button>
+</div>
+</section>
+<section class="modes section" id="modes">
+<div class="wrap">
+<div class="mode-content">
+<div class="tag"><svg><use href="#orbit"></use></svg><span>Four ways to take a break</span></div>
+<h2>A pause that fits.</h2>
+<div class="modes-list">
+<article>
+<h3><button aria-controls="mode-ai" aria-expanded="true"><span>While AI responds</span><svg><use href="#plus"></use></svg></button></h3>
+<div id="mode-ai"><p>Connect an AI tool and step away for 35 seconds while it works. A soft chime lets you know when a reply or approval is waiting.</p><button class="inline-demo" data-practice="ai"><svg><use href="#play"></use></svg><span>Try the guided break</span></button></div>
+</article>
+<article>
+<h3><button aria-controls="mode-coding" aria-expanded="false"><span>Coding breaks</span><svg><use href="#plus"></use></svg></button></h3>
+<div hidden="" id="mode-coding"><p>Once a break is due, wait until an agent begins work or a connected terminal command runs for 20 seconds. Choose when to step away.</p></div>
+</article>
+<article>
+<h3><button aria-controls="mode-pause" aria-expanded="false"><span>Natural pauses</span><svg><use href="#plus"></use></svg></button></h3>
+<div hidden="" id="mode-pause"><p>Finish your sentence. When a break is due, LumenEye waits for eight seconds without typing and checks that you’ve stopped scrolling or dragging.</p></div>
+</article>
+<article>
+<h3><button aria-controls="mode-timer" aria-expanded="false"><span>Classic timer</span><svg><use href="#plus"></use></svg></button></h3>
+<div hidden="" id="mode-timer"><p>Start with a 20-minute focus block and a 20-second view of the coast. Adjust your pace, schedule longer breaks, or let meetings pass in peace.</p><button class="inline-demo" data-practice="away"><svg><use href="#play"></use></svg><span>Look away for 20 seconds</span></button></div>
+</article>
+</div>
+</div>
+<figure class="mode-view">
+<div class="shot">
+<img alt="LumenEye guided break" loading="lazy" src="../media/ui/Guided-en.png"/>
+<img alt="Codex break invitation" hidden="" loading="lazy" src="../media/ui/Invitation-en.png"/>
+<img alt="Smart Pause settings" hidden="" loading="lazy" src="../media/ui/Rhythm-en.png"/>
+<img alt="Menu bar timer and break options" hidden="" loading="lazy" src="../media/ui/Menu-en.png"/>
+</div>
+<figcaption><span>Inside LumenEye</span><span>macOS</span></figcaption>
+</figure>
+</div>
+</section>
+<section aria-label="Nine nature soundscapes" class="listen section" id="listen">
+<div aria-hidden="true" class="listen-photo scene-photo"></div>
+<div class="wrap">
+<div class="scene-info">
+<div aria-atomic="true" aria-live="polite">
+<div class="tag"><svg aria-hidden="true"><use href="#pin"></use></svg><span id="scene-place">Isola Bella, Sicily</span></div>
+<h2 id="scene-line">Waves against the rocks.</h2>
+</div>
+<button class="scene-start" data-practice="quick"><svg aria-hidden="true"><use href="#play"></use></svg><span>Take 35 seconds</span></button>
+</div>
+<div class="studio">
+<div class="track-controls">
+<button aria-label="Play or pause" aria-pressed="false" class="round" data-sound=""><svg><use href="#play"></use></svg></button>
+<div class="now"><strong id="track">Waves</strong><span id="position">00:00 / 00:48</span></div>
+<div class="wavebox"><div aria-hidden="true" class="waveform"></div><input aria-label="Playback position" id="seek" max="1000" min="0" type="range" value="0"/></div>
+<div class="volume"><svg><use href="#speaker"></use></svg><input aria-label="Volume" id="level" max="100" min="0" type="range" value="65"/></div>
+</div>
+<div aria-label="Choose a recording" class="tracks" role="group"></div>
+<div class="audio-error" role="status"></div>
+</div>
+</div>
+</section>
+<section class="section pricing" id="pricing">
+<div class="wrap">
+<div class="price-content">
+<div class="tag"><svg><use href="#sun"></use></svg><span>Mac App Store · Planned pricing</span></div>
+<h2>Pay once. Keep it.</h2>
+<p>All four reminder modes, eleven Sicilian photographs and nine nature recordings are included in the planned one-time purchase.</p>
+<div class="price"><b>$9.99</b><span>First 30 days · Then $14.99</span></div>
+<a class="cta dark" href="https://github.com/vibelau/lumeneye" rel="noopener" target="_blank"><span>View on GitHub</span><svg aria-hidden="true"><use href="#external"></use></svg></a>
+<p class="small">Free web demo. The Mac app is not yet for sale. Final prices and availability will appear on the Mac App Store.</p>
+</div>
+<figure><img alt="A green hillside and ruins overlooking the coast of Sicily" loading="lazy" src="../media/Hillside.jpg"/>
+<figcaption><svg><use href="#pin"></use></svg><span>Sicily, Italy</span></figcaption>
+</figure>
+</div>
+</section>
+<section class="section faq" id="faq">
+<div class="wrap">
+<h2>Good to know.</h2>
+<div class="questions">
+<details><summary><span>What is LumenEye for Mac?</span><svg><use href="#plus"></use></svg></summary>
+<p>LumenEye is a Mac menu bar app that reminds you to look away from the screen. Try a 35-second guided break while your AI tool works, wait for a pause in typing, or use a regular timer.</p>
+</details>
+<details><summary><span>Can I use the soundscapes offline?</span><svg><use href="#plus"></use></svg></summary>
+<p>Yes. The Mac app includes 11 photographs of Sicily and 9 field recordings from around the world. Choose window rain to see Taormina or birdsong to see the Nebrodi forest. The web demo streams the recordings.</p>
+</details>
+<details><summary><span>Which Macs are supported?</span><svg><use href="#plus"></use></svg></summary>
+<p>The Mac app is designed for macOS 14 or later on Apple Silicon or Intel. While it is in development, try a guided break in your browser on a computer or phone.</p>
+</details>
+<details><summary><span>Do I need a camera or an AI tool?</span><svg><use href="#plus"></use></svg></summary>
+<p>No. Classic and natural breaks work on their own. Camera access is optional for calibration and blink detection. Frames are processed on the Mac and never saved. This page never requests camera access.</p>
+</details>
+<details><summary><span>How does LumenEye know when AI is done?</span><svg><use href="#plus"></use></svg></summary>
+<p>Connect Codex or Claude Code in Smart Pause. A turn ending does not guarantee a successful result. A local helper reads task status and a session identifier from tool events, without storing prompts or replies. ChatGPT, Claude and Chrome detection uses an optional Accessibility helper and may miss changes. The web demo simulates the wait.</p>
+</details>
+<details><summary><span>Will a reminder interrupt my meeting?</span><svg><use href="#plus"></use></svg></summary>
+<p>Enable Smart Pause for calls, video playback and screen sharing. Detection depends on signals available from macOS and each app. You can also pause reminders from the menu bar.</p>
+</details>
+<details><summary><span>How does the light change through the day?</span><svg><use href="#plus"></use></svg></summary>
+<p>Choose adaptive light and sound for a breezy hillside in the morning, waves at midday and soft rain at night. Optional desktop warmth adds a subtle tint without changing hardware brightness.</p>
+</details>
+<details><summary><span>Is there a subscription?</span><svg><use href="#plus"></use></svg></summary>
+<p>The browser demo is free. The Mac app is planned as a single paid download with no subscription.</p>
+</details>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="frame">
+<a class="brand" href="#home"><svg><use href="#orbit"></use></svg>LumenEye</a>
+<span>© 2026 LumenEye</span>
+<button data-open="credits">Photography &amp; sound</button>
+<a href="support/">Support</a>
+<a href="privacy/">Privacy policy</a>
+</div></footer>
+<audio id="sound" loop="" playsinline="" preload="none"></audio>
+<dialog aria-labelledby="credits-title" class="panel" id="credits">
+<button aria-label="Close" class="close" data-close=""><svg><use href="#close"></use></svg></button>
+<h2 id="credits-title">Photography &amp; sound</h2>
+<p>Eleven photographs from Sicily, sourced from Unsplash and Wikimedia Commons. The scenery is paired with recordings made around the world.</p>
+<div class="photo-credit"><span id="credit-place"></span><strong id="credit-name"></strong><a id="credit-source" rel="noopener" target="_blank">Original photograph</a></div>
+<a href="../media/Photography.txt" rel="noopener" target="_blank">Photography credits &amp; license</a>
+<p>Recordings are licensed under CC BY 4.0 or CC0.</p>
+<a href="../media/FieldRecordings.txt" rel="noopener" target="_blank">Recording credits, edits &amp; licenses</a>
+</dialog>
+<dialog aria-labelledby="prompt" id="practice">
+<div class="practice-photo scene-photo"></div>
+<div class="practice-top">
+<a class="brand" data-close="" href="#home"><svg><use href="#orbit"></use></svg>LumenEye</a>
+<button aria-label="End demo" class="close" data-close=""><svg><use href="#close"></use></svg></button>
+</div>
+<div class="practice-main">
+<div class="practice-name"></div>
+<div class="clock"><svg viewbox="0 0 132 132"><circle cx="66" cy="66" pathlength="1" r="64"></circle><circle class="progress" cx="66" cy="66" pathlength="1" r="64"></circle></svg><span id="remaining"></span></div>
+<h2 aria-live="polite" autofocus="" id="prompt" tabindex="-1"></h2>
+<div aria-hidden="true" class="stage"></div>
+</div>
+<div class="practice-bottom">
+<button aria-label="Toggle sound" id="guide-audio"><svg><use href="#speaker"></use></svg></button>
+<button aria-label="Pause" id="hold"><svg><use href="#pause"></use></svg></button>
+<button data-close="" id="finish">Finish</button>
+</div>
+<span id="practice-error" role="status"></span>
+</dialog>
+</body>
+</html>

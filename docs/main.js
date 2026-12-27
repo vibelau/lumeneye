@@ -5,7 +5,20 @@ const all = (selector, root=document) => Array.from(root.querySelectorAll(select
 const icon = (button, id) => $('use', button).setAttribute('href','#'+id);
 const pad = n => String(n).padStart(2,'0');
 const time = seconds => pad(Math.floor(seconds/60))+':'+pad(Math.floor(seconds%60));
-let en = false;
+const en = document.documentElement.lang === 'en';
+const media = en ? '../media/' : 'media/';
+const localeLink = $('#language');
+const here = new URL(location.href);
+const destination = new URL(localeLink.href);
+function switchURL() {
+  destination.search = location.search;
+  destination.searchParams.delete('lang');
+  destination.hash = location.hash;
+  localeLink.href = destination.href;
+}
+switchURL();
+window.addEventListener('hashchange', switchURL);
+if (here.searchParams.get('lang') === 'en' && !en) location.replace(destination.href);
 const label = pair => pair[en ? 1 : 0];
 const nav = $('#navigation'), navToggle = $('#menu-toggle');
 function navigation(show) {
@@ -78,8 +91,8 @@ const sounds=[
    artist:'Davide Mauro', source:'https://commons.wikimedia.org/wiki/File:Bosco_di_Mangalaviti_07.jpg'}
 ];
 function imagePath(item,small=false){
-  if(item.id==='waves')return 'media/IsolaBella.jpg';
-  return 'media/scenes/'+(small?'thumbs/':'')+item.photo+'.jpg';
+  if(item.id==='waves')return media+'IsolaBella.jpg';
+  return media+'scenes/'+(small?'thumbs/':'')+item.photo+'.jpg';
 }
 const localizedPlace=item=>['rain','wind'].includes(item.id)?label(item.place):label(item.place)+label(['，西西里',', Sicily']);
 const strip=$('.thumbs');
@@ -106,7 +119,7 @@ function describeScene(){
   $('#scene-line').textContent=label(current.line);
   $('#credit-name').textContent=current.artist;
   $('#credit-source').href=current.source;
-  $('#menu-place').textContent=label(current.id==='waves'?['津加罗海湾','Zingaro Bay']:current.place);
+  $('#menu-place').textContent=label(current.place);
   thumbnails.forEach((button,i)=>{
     button.setAttribute('aria-pressed',sounds[i]===current);
     button.title=label(sounds[i].place)+' · '+label(sounds[i].label);
@@ -121,7 +134,7 @@ function showScene(){
   const small='url("'+imagePath(item,true)+'")';
   root.style.setProperty('--scene-thumb',small);
   root.style.setProperty('--scene-focus',item.focus);
-  root.style.setProperty('--menu-scene',item.id==='waves'?'url("media/Zingaro.jpg")':small);
+  root.style.setProperty('--menu-scene',small);
   // Paint the matching thumbnail immediately, then fade in only the latest
   // full-size selection. A late image must never replace a newer scene.
   const image=new Image();
@@ -195,8 +208,9 @@ function select(item) {
     const url=new URL(location.href);
     if(item.id==='waves')url.searchParams.delete('sound');else url.searchParams.set('sound',item.id);
     history.replaceState(null,'',url);
+    switchURL();
   }
-  player.src='media/audio/'+item.id+'.m4a';
+  player.src=media+'audio/'+item.id+'.m4a';
   wavebars.forEach((bar,n)=>bar.style.height=(9+envelopes[item.id][n]*.91)+'%');
   $('.audio-error').textContent='';
   syncPlayer();
@@ -206,7 +220,7 @@ async function play() {
   const id=++playback;
   $('.audio-error').textContent='';
   $('#practice-error').textContent='';
-  if(!player.hasAttribute('src'))player.src='media/audio/'+current.id+'.m4a';
+  if(!player.hasAttribute('src'))player.src=media+'audio/'+current.id+'.m4a';
   try {
     player.volume=level.valueAsNumber/100;
     await player.play();
@@ -229,7 +243,7 @@ level.oninput=()=>{player.volume=level.valueAsNumber/100};
 seek.oninput=async ()=>{
   const target=seek.valueAsNumber*current.length/1000;
   if(scrub){scrub.target=target;displayProgress();return}
-  if(!player.hasAttribute('src'))player.src='media/audio/'+current.id+'.m4a';
+  if(!player.hasAttribute('src'))player.src=media+'audio/'+current.id+'.m4a';
   if(localAudio || location.protocol==='file:' || (player.seekable.length && player.seekable.end(0)>=target)){
     if(player.readyState===0){player.preload='metadata';player.load()}
     player.currentTime=target;
@@ -349,32 +363,5 @@ practice.addEventListener('close',()=>{
 all('[data-practice]').forEach(btn=>btn.onclick=()=>start(btn.dataset.practice));
 window.addEventListener('pagehide',()=>{if(practice.open){run.wasPlaying=false;practice.close()} stop()});
 
-const translate = all('[data-en],[data-label],[data-alt]').map(el=>{
-  const prop=el.hasAttribute('data-en')?'textContent':el.hasAttribute('data-label')?'aria-label':'alt';
-  const chinese=prop==='textContent'?el.textContent:el.getAttribute(prop);
-  return ()=> {
-    const value= en?(el.dataset.en||el.dataset.label||el.dataset.alt):chinese;
-    if(prop==='textContent')el.textContent=value;else el.setAttribute(prop,value);
-  };
-});
-const screenshots = photos.map(img=>[img.getAttribute('src'),img.dataset.enSrc]);
-function setLanguage(english){
-  en=english;
-  document.documentElement.lang=en?'en':'zh-CN';
-  document.title=label(['LumenEye · 给眼睛一点西西里海风','LumenEye · A Sicilian break for your Mac']);
-  $('#language span').textContent=label(['EN','中文']);
-  $('#language').setAttribute('aria-label',label(['Switch to English','切换至中文']));
-  translate.forEach(fn=>fn());
-  photos.forEach((img,i)=>{img.src=label(screenshots[i])});
-  describeScene();syncPlayer();
-}
-$('#language').onclick=()=>{
-  setLanguage(!en);
-  if(location.protocol==='file:')return;
-  const url=new URL(location.href);
-  if(en)url.searchParams.set('lang','en');else url.searchParams.delete('lang');
-  history.replaceState(null,'',url);
-};
 showScene();
-if(new URLSearchParams(location.search).get('lang')==='en')setLanguage(true);
-else syncPlayer();
+syncPlayer();

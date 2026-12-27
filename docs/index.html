@@ -1,259 +1,386 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light">
-<meta name="theme-color" content="#103b48">
-<title>LumenEye · 给眼睛一点西西里海风</title>
-<meta name="description" content="LumenEye 是一款原生 Mac 休息提醒工具。在输入停顿或等待 AI 回复时，听海浪、看远方。在线体验 35 秒换焦休息和九种自然声景。">
-<meta property="og:title" content="LumenEye · 给眼睛一点西西里海风">
-<meta property="og:description" content="把等待 AI 的片刻，留给眼睛。为 macOS 设计。">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+<meta content="light" name="color-scheme"/>
+<meta content="#103b48" name="theme-color"/>
+<title>LumenEye for Mac｜等 AI 回复时，提醒你离屏休息</title>
+<meta name="description" content="LumenEye 是 Mac 菜单栏休息提醒应用。趁 Codex、Claude Code 工作时远眺 35 秒，也能在输入停顿时提醒。免费试听九段自然录音，浏览西西里实拍。">
 <link rel="canonical" href="https://vibelau.github.io/lumeneye/">
 <link rel="alternate" hreflang="zh-CN" href="https://vibelau.github.io/lumeneye/">
-<link rel="alternate" hreflang="en" href="https://vibelau.github.io/lumeneye/?lang=en">
+<link rel="alternate" hreflang="en" href="https://vibelau.github.io/lumeneye/en/">
+<link rel="alternate" hreflang="x-default" href="https://vibelau.github.io/lumeneye/">
 <meta property="og:site_name" content="LumenEye">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vibelau.github.io/lumeneye/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="LumenEye for Mac｜等 AI 回复时，提醒你离屏休息">
+<meta property="og:description" content="LumenEye 是 Mac 菜单栏休息提醒应用。趁 Codex、Claude Code 工作时远眺 35 秒，也能在输入停顿时提醒。免费试听九段自然录音，浏览西西里实拍。">
 <meta property="og:image" content="https://vibelau.github.io/lumeneye/media/preview.jpg">
-<meta property="og:image:alt" content="贝拉岛海湾与 LumenEye 菜单栏预览">
+<meta property="og:image:alt" content="贝拉岛与 LumenEye 菜单栏">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<link rel="icon" href="mark.svg">
-<link rel="preload" as="image" href="media/IsolaBella.jpg" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=2">
-<script src="waveforms.js" defer></script>
-<script src="main.js?v=2" defer></script>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://vibelau.github.io/lumeneye/#site",
+      "name": "LumenEye for Mac",
+      "url": "https://vibelau.github.io/lumeneye/",
+      "inLanguage": [
+        "zh-CN",
+        "en"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://vibelau.github.io/lumeneye/#mac",
+      "name": "LumenEye",
+      "alternateName": "LumenEye for Mac",
+      "url": "https://vibelau.github.io/lumeneye/",
+      "description": "LumenEye 是 Mac 菜单栏休息提醒应用。趁 Codex、Claude Code 工作时远眺 35 秒，也能在输入停顿时提醒。免费试听九段自然录音，浏览西西里实拍。",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "macOS 14+",
+      "processorRequirements": "Apple silicon or Intel",
+      "image": "https://vibelau.github.io/lumeneye/media/preview.jpg",
+      "featureList": [
+        "AI 等候",
+        "编程间隙",
+        "自然停顿",
+        "经典定时",
+        "离线自然声景"
+      ],
+      "sameAs": "https://github.com/vibelau/lumeneye",
+      "softwareHelp": {
+        "@type": "WebPage",
+        "url": "https://vibelau.github.io/lumeneye/support/"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://vibelau.github.io/lumeneye/#page",
+      "name": "LumenEye for Mac｜等 AI 回复时，提醒你离屏休息",
+      "url": "https://vibelau.github.io/lumeneye/",
+      "description": "LumenEye 是 Mac 菜单栏休息提醒应用。趁 Codex、Claude Code 工作时远眺 35 秒，也能在输入停顿时提醒。免费试听九段自然录音，浏览西西里实拍。",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@id": "https://vibelau.github.io/lumeneye/#site"
+      },
+      "about": {
+        "@id": "https://vibelau.github.io/lumeneye/#mac"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vibelau.github.io/lumeneye/#faq",
+      "inLanguage": "zh-CN",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "LumenEye 是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LumenEye 是一款 Mac 菜单栏休息提醒应用。你可以趁 AI 生成回复时休息 35 秒，等到停下输入再收到提醒，或按固定间隔远眺。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "风景和声音能离线使用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以。Mac 版内置 11 张西西里实拍和 9 段来自世界各地的自然实录。选窗前雨，画面会切到陶尔米纳。选林间鸟鸣，看到的就是内布罗迪山林。网页试听需要网络。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些 Mac？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mac 版适用于 macOS 14 及以上系统，兼容 Apple Silicon 和 Intel。目前还在开发中，你可以先在电脑或手机浏览器里体验一次休息。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "必须开摄像头或使用 AI 吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不需要。经典定时和自然停顿可以独立使用。只有主动校准或开启眨眼识别时才需要相机，画面在本机实时处理，不保存。网页体验不调用摄像头。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "怎么知道 AI 已经回复了？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在「智能暂停」中连接 Codex 或 Claude Code。回合结束不代表任务一定成功。本地连接工具从任务事件中提取状态和会话标识，不保存提问或回复。ChatGPT、Claude 桌面端及 Chrome 的可选观察器需要辅助功能权限，识别可能有遗漏。网页仅模拟等候体验。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "开会、录屏时会被打断吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可在「智能暂停」中开启会议、视频播放、录屏和共享避让。识别取决于系统和应用提供的信号，也可在菜单栏手动暂停计时。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "光线和声景会随时间变化吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "开启「随光环境」，清晨是草坡上的风，午后是海湾的浪，入夜后转为细雨。还可以打开桌面柔光，让屏幕稍微偏暖，显示器硬件亮度保持不变。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "需要订阅吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "网页体验免费。Mac 版计划一次买断，无需订阅。"
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<meta content="strict-origin-when-cross-origin" name="referrer"/>
+<link href="mark.svg" rel="icon"/>
+<link as="image" fetchpriority="high" href="media/IsolaBella.jpg" rel="preload"/>
+<link href="style.css?v=3" rel="stylesheet"/>
+<script defer="" src="waveforms.js"></script>
+<script defer="" src="main.js?v=3"></script>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" class="sheet" aria-hidden="true">
-<symbol id="orbit" viewBox="0 0 40 40"><g stroke="currentColor" stroke-width="3.65" stroke-linecap="round" fill="none"><path d="M24 3.9A16.6 16.6 0 1 0 36 15"/><path d="M10.5 19a10.6 10.6 0 0 0 15 10.3" stroke-width="3"/></g><circle cx="31.7" cy="7.7" r="4.55" fill="currentColor" stroke="none"/></symbol>
-<symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
-<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.7c0-1.2 1.3-2 2.4-1.3l12 7.3a1.5 1.5 0 0 1 0 2.6l-12 7.3A1.55 1.55 0 0 1 6 19.3Z" stroke="none" fill="currentColor"/></symbol>
-<symbol id="pause" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="4.8" d="M8 5v14m8-14v14" stroke-linecap="round"/></symbol>
-<symbol id="waves" viewBox="0 0 26 24"><path d="M2 7q2.5 2.5 5.5 0t5.5 0 5.5 0T24 7M2 12q2.5 2.5 5.5 0t5.5 0 5.5 0t5.5 0M2 17q2.5 2.5 5.5 0t5.5 0 5.5 0t5.5 0"/></symbol>
-<symbol id="speaker" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
-<symbol id="muted" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13 1 5 5m0-5-5 5"/></symbol>
-<symbol id="sun" viewBox="0 0 24 24"><path d="M3 16h18M5 20h14M6 12a6 6 0 0 1 12 0M12 2v1M4.6 5.2l.8.9m13.2 0 .8-.9M2 11h1m18 0h1"/></symbol>
-<symbol id="drop" viewBox="0 0 24 24"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"/><path d="M8.5 15q0 2 2 3"/></symbol>
-<symbol id="moon" viewBox="0 0 24 24"><path d="M10 2.6a9.6 9.6 0 1 0 11 13A10 10 0 0 1 10 2.6ZM17 2v6m-3-3h6m1 4v3m-1.5-1.5h3"/></symbol>
-<symbol id="wind" viewBox="0 0 24 24"><path d="M3 8h8a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M5 16h9a3 3 0 1 1-3 3"/></symbol>
-<symbol id="leaf" viewBox="0 0 24 24"><path d="M20 3c-4 2-11-1-15 6a7 7 0 0 0 10 9c6-3 5-11 5-15ZM3 22l8-9"/></symbol>
-<symbol id="bird" viewBox="0 0 24 24"><path d="M4 17c8 1 2-9 11-12q4-1 5 3l2 1-3 1C17 20 10 21 4 17Zm3 0q4 1 8-5m-4 7-1 3M16 8h.1"/></symbol>
-<symbol id="rain" viewBox="0 0 24 24"><path d="M5 15a4 4 0 0 1 0-8 6.5 6.5 0 0 1 12.5 0 4 4 0 1 1 1.5 8M9 14l-2 6m6-5-2 6m6-7-2 6"/></symbol>
-<symbol id="window" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 3v18M3 12h18M2 21h20"/></symbol>
-<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
-<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></symbol>
-<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-<symbol id="bars" viewBox="0 0 24 24"><path d="M3 8.5h18M3 15.5h18"/></symbol>
-<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
-<symbol id="headphones" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 16q0-4 5-4v9q-5 0-5-5Zm18 0q0-4-5-4v9q5 0 5-5Z"/></symbol>
-<symbol id="wifi" viewBox="0 0 24 24"><path d="M1 8a17 17 0 0 1 22 0M4.5 12a12 12 0 0 1 15 0M8 16a6 6 0 0 1 8 0M12 20h.1" stroke-width="2.6"/></symbol>
-<symbol id="battery" viewBox="0 0 28 16"><rect x="1" y="2" width="23" height="12" rx="3"/><path d="M27 7v2"/><rect x="3.4" y="4.4" width="17" height="7.2" rx="1" fill="currentColor" stroke="none"/></symbol>
-<symbol id="controls" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="3.5"/><rect x="3" y="14" width="18" height="7" rx="3.5"/><circle cx="7" cy="6.5" r="1.9" fill="currentColor" stroke="none"/><circle cx="17" cy="17.5" r="1.9" fill="currentColor" stroke="none"/></symbol>
+<svg aria-hidden="true" class="sheet" xmlns="http://www.w3.org/2000/svg">
+<symbol id="orbit" viewbox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3.65"><path d="M24 3.9A16.6 16.6 0 1 0 36 15"></path><path d="M10.5 19a10.6 10.6 0 0 0 15 10.3" stroke-width="3"></path></g><circle cx="31.7" cy="7.7" fill="currentColor" r="4.55" stroke="none"></circle></symbol>
+<symbol id="external" viewbox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"></path></symbol>
+<symbol id="play" viewbox="0 0 24 24"><path d="M6 4.7c0-1.2 1.3-2 2.4-1.3l12 7.3a1.5 1.5 0 0 1 0 2.6l-12 7.3A1.55 1.55 0 0 1 6 19.3Z" fill="currentColor" stroke="none"></path></symbol>
+<symbol id="pause" viewbox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke="currentColor" stroke-linecap="round" stroke-width="4.8"></path></symbol>
+<symbol id="waves" viewbox="0 0 26 24"><path d="M2 7q2.5 2.5 5.5 0t5.5 0 5.5 0T24 7M2 12q2.5 2.5 5.5 0t5.5 0 5.5 0t5.5 0M2 17q2.5 2.5 5.5 0t5.5 0 5.5 0t5.5 0"></path></symbol>
+<symbol id="speaker" viewbox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"></path></symbol>
+<symbol id="muted" viewbox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13 1 5 5m0-5-5 5"></path></symbol>
+<symbol id="sun" viewbox="0 0 24 24"><path d="M3 16h18M5 20h14M6 12a6 6 0 0 1 12 0M12 2v1M4.6 5.2l.8.9m13.2 0 .8-.9M2 11h1m18 0h1"></path></symbol>
+<symbol id="drop" viewbox="0 0 24 24"><path d="M12 2C8 8 5 11 5 15a7 7 0 0 0 14 0c0-4-3-7-7-13Z"></path><path d="M8.5 15q0 2 2 3"></path></symbol>
+<symbol id="moon" viewbox="0 0 24 24"><path d="M10 2.6a9.6 9.6 0 1 0 11 13A10 10 0 0 1 10 2.6ZM17 2v6m-3-3h6m1 4v3m-1.5-1.5h3"></path></symbol>
+<symbol id="wind" viewbox="0 0 24 24"><path d="M3 8h8a3 3 0 1 0-3-3M2 12h17a3 3 0 1 0-3-3M5 16h9a3 3 0 1 1-3 3"></path></symbol>
+<symbol id="leaf" viewbox="0 0 24 24"><path d="M20 3c-4 2-11-1-15 6a7 7 0 0 0 10 9c6-3 5-11 5-15ZM3 22l8-9"></path></symbol>
+<symbol id="bird" viewbox="0 0 24 24"><path d="M4 17c8 1 2-9 11-12q4-1 5 3l2 1-3 1C17 20 10 21 4 17Zm3 0q4 1 8-5m-4 7-1 3M16 8h.1"></path></symbol>
+<symbol id="rain" viewbox="0 0 24 24"><path d="M5 15a4 4 0 0 1 0-8 6.5 6.5 0 0 1 12.5 0 4 4 0 1 1 1.5 8M9 14l-2 6m6-5-2 6m6-7-2 6"></path></symbol>
+<symbol id="window" viewbox="0 0 24 24"><rect height="18" rx="3" width="18" x="3" y="3"></rect><path d="M12 3v18M3 12h18M2 21h20"></path></symbol>
+<symbol id="pin" viewbox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12s-8-7-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="2.8"></circle></symbol>
+<symbol id="globe" viewbox="0 0 24 24"><circle cx="12" cy="12" r="9.5"></circle><ellipse cx="12" cy="12" rx="4.3" ry="9.5"></ellipse><path d="M3 12h18"></path></symbol>
+<symbol id="close" viewbox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+<symbol id="bars" viewbox="0 0 24 24"><path d="M3 8.5h18M3 15.5h18"></path></symbol>
+<symbol id="plus" viewbox="0 0 24 24"><path d="M4 12h16M12 4v16"></path></symbol>
+<symbol id="headphones" viewbox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 16q0-4 5-4v9q-5 0-5-5Zm18 0q0-4-5-4v9q5 0 5-5Z"></path></symbol>
+<symbol id="wifi" viewbox="0 0 24 24"><path d="M1 8a17 17 0 0 1 22 0M4.5 12a12 12 0 0 1 15 0M8 16a6 6 0 0 1 8 0M12 20h.1" stroke-width="2.6"></path></symbol>
+<symbol id="battery" viewbox="0 0 28 16"><rect height="12" rx="3" width="23" x="1" y="2"></rect><path d="M27 7v2"></path><rect fill="currentColor" height="7.2" rx="1" stroke="none" width="17" x="3.4" y="4.4"></rect></symbol>
+<symbol id="controls" viewbox="0 0 24 24"><rect height="7" rx="3.5" width="18" x="3" y="3"></rect><rect height="7" rx="3.5" width="18" x="3" y="14"></rect><circle cx="7" cy="6.5" fill="currentColor" r="1.9" stroke="none"></circle><circle cx="17" cy="17.5" fill="currentColor" r="1.9" stroke="none"></circle></symbol>
 </svg>
-
 <main>
-<section class="hero" id="home" aria-labelledby="title">
-  <div class="land" aria-hidden="true">
-    <div class="landscape scene-photo"></div>
-  </div>
-  <header class="frame head">
-    <a class="brand" href="#home" aria-label="LumenEye"><svg><use href="#orbit"/></svg>LumenEye</a>
-    <nav id="navigation">
-      <a href="#modes" data-en="How it works">功能介绍</a>
-      <a href="#listen" data-en="Soundscapes">自然声景</a>
-      <a href="#pricing" data-en="Pricing">买断计划</a>
-      <a href="#faq" data-en="FAQ">常见问题</a>
-    </nav>
-    <div class="controls">
-      <button id="language" aria-label="Switch to English"><svg><use href="#globe"/></svg><span>EN</span></button>
-      <a class="repo-link" href="https://github.com/vibelau/lumeneye" target="_blank" rel="noopener">GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
-      <button id="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="导航" data-label="Navigation"><svg><use href="#bars"/></svg></button>
-    </div>
-  </header>
-  <div class="frame center">
-    <div class="lead">
-      <div class="tag"><svg><use href="#waves"/></svg><span data-en="A native Mac break reminder">macOS 原生休息提醒</span></div>
-      <h1 id="title"><span data-en="A sea breeze">给眼睛一点</span><br><em data-en="for your eyes.">西西里海风。</em></h1>
-      <p><span data-en="While AI works, step away from your Mac.">在输入停顿、等待 AI 回复的间隙，</span><br><span id="listen-invite" data-en="Hear the waves. Look into the distance.">听听海浪，把目光交给远方。</span></p>
-      <div class="calls">
-        <button class="cta" data-practice="quick"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Try 35 seconds">体验 35 秒</span></button>
-        <a class="demo-start" href="#listen"><span class="play"><svg aria-hidden="true"><use href="#headphones"/></svg></span><span data-en="Listen">试听声景</span></a>
-      </div>
-      <div class="requirements" data-en="Web demo　·　No camera or sign-in needed">网页体验　·　无需登录或开启摄像头</div>
-    </div>
-    <div class="mac" aria-label="菜单栏交互预览" data-label="Interactive menu bar preview">
-      <div class="macbar" aria-hidden="true">
-        <svg><use href="#moon"/></svg><span class="selected"><svg><use href="#orbit"/></svg>20:00</span><svg><use href="#battery"/></svg><svg><use href="#wifi"/></svg><svg><use href="#controls"/></svg><span>9:41</span>
-      </div>
-      <div class="popover">
-        <div class="pop-head">
-          <div class="pop-logo"><svg><use href="#orbit"/></svg>LumenEye
-            <button class="pop-audio" data-sound aria-label="试听声景" data-label="Play soundscape"><svg><use href="#speaker"/></svg></button>
-          </div>
-          <div class="pop-timer">
-            <div><span data-en="Next break in">距离下次休息</span><strong>20:00</strong></div>
-            <button data-practice="away"><svg><use href="#play"/></svg><span data-en="Start break">立即休息</span></button>
-          </div>
-          <div class="line"></div>
-          <div class="pop-fine"><span data-en="Short break  ·  20 sec">短休息　·　20 秒</span><span id="menu-place">津加罗海湾</span></div>
-        </div>
-        <div class="pop-list">
-          <div class="pop-title"><span data-en="Take a break">休息方式</span><button data-practice="ai"><svg><use href="#headphones"/></svg><span data-en="AI wait">离屏等候</span></button></div>
-          <button data-practice="away"><i><svg><use href="#sun"/></svg></i><b data-en="Look away">远眺放松</b><small data-en="20 sec">20 秒</small><svg><use href="#play"/></svg></button>
-          <button data-practice="blink"><i><svg><use href="#drop"/></svg></i><b data-en="Blink slowly">眨眼除雾</b><small data-en="10 sec">10 秒</small><svg><use href="#play"/></svg></button>
-          <button data-practice="rest"><i><svg><use href="#moon"/></svg></i><b data-en="Close your eyes">闭眼放松</b><small data-en="2 min">2 分钟</small><svg><use href="#play"/></svg></button>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div class="frame hero-foot">
-    <div class="places">
-      <div class="thumbs" role="group" aria-label="切换风景和对应的自然声" data-label="Choose a scene and its sound"></div>
-      <div class="location"><svg><use href="#pin"/></svg><span id="place" aria-live="polite">贝拉岛，西西里</span></div>
-    </div>
-    <button class="ambient" data-sound><span class="signal" aria-hidden="true"></span><span id="ambient-label">聆听海浪</span></button>
-  </div>
+<section aria-labelledby="title" class="hero" id="home">
+<div aria-hidden="true" class="land">
+<div class="landscape scene-photo"></div>
+</div>
+<header class="frame head">
+<a aria-label="LumenEye" class="brand" href="#home"><svg><use href="#orbit"></use></svg>LumenEye</a>
+<nav id="navigation">
+<a href="#modes">功能介绍</a>
+<a href="#listen">自然声景</a>
+<a href="#pricing">买断计划</a>
+<a href="#faq">常见问题</a>
+</nav>
+<div class="controls">
+<a aria-label="Switch to English" href="en/" id="language"><svg><use href="#globe"></use></svg><span>EN</span></a>
+<a class="repo-link" href="https://github.com/vibelau/lumeneye" rel="noopener" target="_blank">GitHub<svg aria-hidden="true"><use href="#external"></use></svg></a>
+<button aria-controls="navigation" aria-expanded="false" aria-label="导航" id="menu-toggle"><svg><use href="#bars"></use></svg></button>
+</div>
+</header>
+<div class="frame center">
+<div class="lead">
+<div class="tag"><svg><use href="#waves"></use></svg><span>LumenEye · Mac 菜单栏休息提醒</span></div>
+<h1 id="title"><span>给眼睛一点</span><br/><em>西西里海风。</em></h1>
+<p><span>在输入停顿、等待 AI 回复的间隙，</span><br/><span id="listen-invite">听听海浪，把目光交给远方。</span></p>
+<div class="calls">
+<button class="cta" data-practice="quick"><svg aria-hidden="true"><use href="#play"></use></svg><span>体验 35 秒</span></button>
+<a class="demo-start" href="#listen"><span class="play"><svg aria-hidden="true"><use href="#headphones"></use></svg></span><span>试听声景</span></a>
+</div>
+<div class="requirements">网页体验　·　无需登录或开启摄像头</div>
+</div>
+<div aria-label="菜单栏交互预览" class="mac">
+<div aria-hidden="true" class="macbar">
+<svg><use href="#moon"></use></svg><span class="selected"><svg><use href="#orbit"></use></svg>20:00</span><svg><use href="#battery"></use></svg><svg><use href="#wifi"></use></svg><svg><use href="#controls"></use></svg><span>9:41</span>
+</div>
+<div class="popover">
+<div class="pop-head">
+<div class="pop-logo"><svg><use href="#orbit"></use></svg>LumenEye
+            <button aria-label="试听声景" class="pop-audio" data-sound=""><svg><use href="#speaker"></use></svg></button>
+</div>
+<div class="pop-timer">
+<div><span>距离下次休息</span><strong>20:00</strong></div>
+<button data-practice="away"><svg><use href="#play"></use></svg><span>立即休息</span></button>
+</div>
+<div class="line"></div>
+<div class="pop-fine"><span>短休息　·　20 秒</span><span id="menu-place">贝拉岛</span></div>
+</div>
+<div class="pop-list">
+<div class="pop-title"><span>休息方式</span><button data-practice="ai"><svg><use href="#headphones"></use></svg><span>离屏等候</span></button></div>
+<button data-practice="away"><i><svg><use href="#sun"></use></svg></i><b>远眺放松</b><small>20 秒</small><svg><use href="#play"></use></svg></button>
+<button data-practice="blink"><i><svg><use href="#drop"></use></svg></i><b>眨眼除雾</b><small>10 秒</small><svg><use href="#play"></use></svg></button>
+<button data-practice="rest"><i><svg><use href="#moon"></use></svg></i><b>闭眼放松</b><small>2 分钟</small><svg><use href="#play"></use></svg></button>
+</div>
+</div>
+</div>
+</div>
+<div class="frame hero-foot">
+<div class="places">
+<div aria-label="切换风景和对应的自然声" class="thumbs" role="group"></div>
+<div class="location"><svg><use href="#pin"></use></svg><span aria-live="polite" id="place">贝拉岛，西西里</span></div>
+</div>
+<button class="ambient" data-sound=""><span aria-hidden="true" class="signal"></span><span id="ambient-label">聆听海浪</span></button>
+</div>
 </section>
-<section id="modes" class="modes section">
-  <div class="wrap">
-    <div class="mode-content">
-      <div class="tag"><svg><use href="#orbit"/></svg><span data-en="Four ways to take a break">四种休息时机</span></div>
-      <h2 data-en="A pause that fits.">等到合适的间隙。</h2>
-      <div class="modes-list">
-        <article>
-          <h3><button aria-expanded="true" aria-controls="mode-ai"><span data-en="While AI responds">AI 等候</span><svg><use href="#plus"/></svg></button></h3>
-          <div id="mode-ai"><p data-en="Connect an AI tool and step away for 35 seconds while it works. A soft chime lets you know when a reply or approval is waiting.">连接 AI 工具后，趁它生成回复，离屏休息 35 秒。回复就绪或需要你审批时，听到提示音再回来。</p><button class="inline-demo" data-practice="ai"><svg><use href="#play"/></svg><span data-en="Try the guided break">体验离屏等候</span></button></div>
-        </article>
-        <article>
-          <h3><button aria-expanded="false" aria-controls="mode-coding"><span data-en="Coding breaks">编程间隙</span><svg><use href="#plus"/></svg></button></h3>
-          <div id="mode-coding" hidden><p data-en="Once a break is due, wait until an agent begins work or a connected terminal command runs for 20 seconds. Choose when to step away.">休息到点后，等 Agent 开始任务，或接入的终端命令运行满 20 秒，再递来一张小小的休息邀请。</p></div>
-        </article>
-        <article>
-          <h3><button aria-expanded="false" aria-controls="mode-pause"><span data-en="Natural pauses">自然停顿</span><svg><use href="#plus"/></svg></button></h3>
-          <div id="mode-pause" hidden><p data-en="Finish your sentence. When a break is due, LumenEye waits for eight seconds without typing and checks that you’ve stopped scrolling or dragging.">先写完这一句。休息到点，键盘安静 8 秒，鼠标也停下滚动和拖拽时，提醒才会出现。</p></div>
-        </article>
-        <article>
-          <h3><button aria-expanded="false" aria-controls="mode-timer"><span data-en="Classic timer">经典定时</span><svg><use href="#plus"/></svg></button></h3>
-          <div id="mode-timer" hidden><p data-en="Start with a 20-minute focus block and a 20-second view of the coast. Adjust your pace, schedule longer breaks, or let meetings pass in peace.">从专注 20 分钟、远眺 20 秒开始。也可以按习惯调整间隔，穿插长休息，开会时自动暂停。</p><button class="inline-demo" data-practice="away"><svg><use href="#play"/></svg><span data-en="Look away for 20 seconds">远眺 20 秒</span></button></div>
-        </article>
-      </div>
-    </div>
-    <figure class="mode-view">
-      <div class="shot">
-        <img src="media/ui/Guided.png" data-en-src="media/ui/Guided-en.png" loading="lazy" alt="LumenEye 引导休息界面" data-alt="LumenEye guided break">
-        <img src="media/ui/Invitation.png" data-en-src="media/ui/Invitation-en.png" loading="lazy" alt="Codex 休息邀请" data-alt="Codex break invitation" hidden>
-        <img src="media/ui/Rhythm.png" data-en-src="media/ui/Rhythm-en.png" loading="lazy" alt="智能暂停设置" data-alt="Smart Pause settings" hidden>
-        <img src="media/ui/away.png" data-en-src="media/ui/Menu-en.png" loading="lazy" alt="远眺休息界面" data-alt="Menu bar timer and break options" hidden>
-      </div>
-      <figcaption><span data-en="Inside LumenEye">应用实景</span><span>macOS</span></figcaption>
-    </figure>
-  </div>
+<section class="modes section" id="modes">
+<div class="wrap">
+<div class="mode-content">
+<div class="tag"><svg><use href="#orbit"></use></svg><span>四种休息时机</span></div>
+<h2>等到合适的间隙。</h2>
+<div class="modes-list">
+<article>
+<h3><button aria-controls="mode-ai" aria-expanded="true"><span>AI 等候</span><svg><use href="#plus"></use></svg></button></h3>
+<div id="mode-ai"><p>连接 AI 工具后，趁它生成回复，离屏休息 35 秒。回复就绪或需要你审批时，听到提示音再回来。</p><button class="inline-demo" data-practice="ai"><svg><use href="#play"></use></svg><span>体验离屏等候</span></button></div>
+</article>
+<article>
+<h3><button aria-controls="mode-coding" aria-expanded="false"><span>编程间隙</span><svg><use href="#plus"></use></svg></button></h3>
+<div hidden="" id="mode-coding"><p>休息到点后，等 Agent 开始任务，或接入的终端命令运行满 20 秒，再递来一张小小的休息邀请。</p></div>
+</article>
+<article>
+<h3><button aria-controls="mode-pause" aria-expanded="false"><span>自然停顿</span><svg><use href="#plus"></use></svg></button></h3>
+<div hidden="" id="mode-pause"><p>先写完这一句。休息到点，键盘安静 8 秒，鼠标也停下滚动和拖拽时，提醒才会出现。</p></div>
+</article>
+<article>
+<h3><button aria-controls="mode-timer" aria-expanded="false"><span>经典定时</span><svg><use href="#plus"></use></svg></button></h3>
+<div hidden="" id="mode-timer"><p>从专注 20 分钟、远眺 20 秒开始。也可以按习惯调整间隔，穿插长休息，开会时自动暂停。</p><button class="inline-demo" data-practice="away"><svg><use href="#play"></use></svg><span>远眺 20 秒</span></button></div>
+</article>
+</div>
+</div>
+<figure class="mode-view">
+<div class="shot">
+<img alt="LumenEye 引导休息界面" loading="lazy" src="media/ui/Guided.png"/>
+<img alt="Codex 休息邀请" hidden="" loading="lazy" src="media/ui/Invitation.png"/>
+<img alt="智能暂停设置" hidden="" loading="lazy" src="media/ui/Rhythm.png"/>
+<img alt="远眺休息界面" hidden="" loading="lazy" src="media/ui/away.png"/>
+</div>
+<figcaption><span>应用实景</span><span>macOS</span></figcaption>
+</figure>
+</div>
 </section>
-<section id="listen" class="listen section" aria-label="九种自然声景" data-label="Nine nature soundscapes">
-  <div class="listen-photo scene-photo" aria-hidden="true"></div>
-  <div class="wrap">
-    <div class="scene-info">
-      <div aria-live="polite" aria-atomic="true">
-        <div class="tag"><svg aria-hidden="true"><use href="#pin"/></svg><span id="scene-place">贝拉岛，西西里</span></div>
-        <h2 id="scene-line">海浪轻拍礁石。</h2>
-      </div>
-      <button class="scene-start" data-practice="quick"><svg aria-hidden="true"><use href="#play"/></svg><span data-en="Take 35 seconds">在这里休息 35 秒</span></button>
-    </div>
-    <div class="studio">
-      <div class="track-controls">
-        <button class="round" data-sound aria-label="播放或暂停" data-label="Play or pause" aria-pressed="false"><svg><use href="#play"/></svg></button>
-        <div class="now"><strong id="track">海浪</strong><span id="position">00:00 / 00:48</span></div>
-        <div class="wavebox"><div class="waveform" aria-hidden="true"></div><input id="seek" type="range" min="0" max="1000" value="0" aria-label="播放进度" data-label="Playback position"></div>
-        <div class="volume"><svg><use href="#speaker"/></svg><input id="level" type="range" min="0" max="100" value="65" aria-label="音量" data-label="Volume"></div>
-      </div>
-      <div class="tracks" role="group" aria-label="选择录音" data-label="Choose a recording"></div>
-      <div class="audio-error" role="status"></div>
-    </div>
-  </div>
+<section aria-label="九种自然声景" class="listen section" id="listen">
+<div aria-hidden="true" class="listen-photo scene-photo"></div>
+<div class="wrap">
+<div class="scene-info">
+<div aria-atomic="true" aria-live="polite">
+<div class="tag"><svg aria-hidden="true"><use href="#pin"></use></svg><span id="scene-place">贝拉岛，西西里</span></div>
+<h2 id="scene-line">海浪轻拍礁石。</h2>
+</div>
+<button class="scene-start" data-practice="quick"><svg aria-hidden="true"><use href="#play"></use></svg><span>在这里休息 35 秒</span></button>
+</div>
+<div class="studio">
+<div class="track-controls">
+<button aria-label="播放或暂停" aria-pressed="false" class="round" data-sound=""><svg><use href="#play"></use></svg></button>
+<div class="now"><strong id="track">海浪</strong><span id="position">00:00 / 00:48</span></div>
+<div class="wavebox"><div aria-hidden="true" class="waveform"></div><input aria-label="播放进度" id="seek" max="1000" min="0" type="range" value="0"/></div>
+<div class="volume"><svg><use href="#speaker"></use></svg><input aria-label="音量" id="level" max="100" min="0" type="range" value="65"/></div>
+</div>
+<div aria-label="选择录音" class="tracks" role="group"></div>
+<div class="audio-error" role="status"></div>
+</div>
+</div>
 </section>
-<section id="pricing" class="section pricing">
-  <div class="wrap">
-    <div class="price-content">
-      <div class="tag"><svg><use href="#sun"/></svg><span data-en="Personal license · Launch plan">个人版 · 发售计划</span></div>
-      <h2 data-en="Pay once. Keep it.">一次买断，长久相伴。</h2>
-      <p data-en="One person, two Macs. All soundscapes and break modes are included. Keep your licensed version and all 1.x updates. Future major upgrades are optional.">一人两台 Mac，包含所有休息方式和自然声景。永久使用已购版本，享有 1.x 全部更新。未来大版本升级由你决定。</p>
-      <div class="price"><b data-en="$9.99">¥48</b><span data-en="First 30 days · Then $14.99">首发 30 天　·　之后 ¥68</span></div>
-      <a class="cta dark" href="https://github.com/vibelau/lumeneye" target="_blank" rel="noopener"><span data-en="View on GitHub">在 GitHub 查看项目</span><svg aria-hidden="true"><use href="#external"/></svg></a>
-      <p class="small" data-en="The Mac app is in development. A 14-day trial is planned for launch.">Mac 版正在开发中，正式发布时计划提供 14 天免费试用。</p>
-    </div>
-    <figure><img src="media/Hillside.jpg" alt="西西里海岸的绿地与古堡遗迹" data-alt="A green hillside and ruins overlooking the coast of Sicily" loading="lazy">
-      <figcaption><svg><use href="#pin"/></svg><span data-en="Sicily, Italy">意大利，西西里岛</span></figcaption>
-    </figure>
-  </div>
+<section class="section pricing" id="pricing">
+<div class="wrap">
+<div class="price-content">
+<div class="tag"><svg><use href="#sun"></use></svg><span>Mac App Store · 发售计划</span></div>
+<h2>一次买断，长久相伴。</h2>
+<p>四种休息时机、十一张西西里风景摄影和九段自然录音，计划全部包含在买断版里。</p>
+<div class="price"><b>¥48</b><span>首发 30 天　·　之后 ¥68</span></div>
+<a class="cta dark" href="https://github.com/vibelau/lumeneye" rel="noopener" target="_blank"><span>在 GitHub 查看项目</span><svg aria-hidden="true"><use href="#external"></use></svg></a>
+<p class="small">网页可免费体验。Mac 版尚未发售，实际价格与可用地区以商店为准。</p>
+</div>
+<figure><img alt="西西里海岸的绿地与古堡遗迹" loading="lazy" src="media/Hillside.jpg"/>
+<figcaption><svg><use href="#pin"></use></svg><span>意大利，西西里岛</span></figcaption>
+</figure>
+</div>
 </section>
 <section class="section faq" id="faq">
-  <div class="wrap">
-    <h2 data-en="Good to know.">常见问题</h2>
-    <div class="questions">
-      <details><summary><span data-en="Which Macs are supported?">支持哪些 Mac？</span><svg><use href="#plus"/></svg></summary>
-        <p data-en="The Mac app is designed for macOS 14 or later on Apple Silicon or Intel. While it is in development, try a guided break in your browser on a computer or phone.">Mac 版适用于 macOS 14 及以上系统，兼容 Apple Silicon 和 Intel。目前还在开发中，你可以先在电脑或手机浏览器里体验一次休息。</p>
-      </details>
-      <details><summary><span data-en="Do I need a camera or an AI tool?">必须开摄像头或使用 AI 吗？</span><svg><use href="#plus"/></svg></summary>
-        <p data-en="No. Classic and natural breaks work on their own. Camera access is optional for calibration and blink detection. Frames are processed on the Mac and never saved. This page never requests camera access.">不需要。经典定时和自然停顿可以独立使用。只有主动校准或开启眨眼识别时才需要相机，画面在本机实时处理，不保存。网页体验不调用摄像头。</p>
-      </details>
-      <details><summary><span data-en="How does LumenEye know when AI is done?">怎么知道 AI 已经回复了？</span><svg><use href="#plus"/></svg></summary>
-        <p data-en="Connect tools like Codex and Claude Code in Smart Pause. A local helper reads task status and a session identifier from tool events, without storing prompts or replies. ChatGPT, Claude and Chrome detection uses an optional Accessibility helper and may miss changes. The web demo simulates the wait.">在「智能暂停」中连接 Codex、Claude Code 等工具。本地连接工具从任务事件中提取状态和会话标识，不保存提问或回复。ChatGPT、Claude 桌面端及 Chrome 的可选观察器需要辅助功能权限，识别可能有遗漏。网页仅模拟等候体验。</p>
-      </details>
-      <details><summary><span data-en="Will a reminder interrupt my meeting?">开会、录屏时会被打断吗？</span><svg><use href="#plus"/></svg></summary>
-        <p data-en="Enable Smart Pause for calls, video playback and screen sharing. Detection depends on signals available from macOS and each app. You can also pause reminders from the menu bar.">可在「智能暂停」中开启会议、视频播放、录屏和共享避让。识别取决于系统和应用提供的信号，也可在菜单栏手动暂停计时。</p>
-      </details>
-      <details><summary><span data-en="How does the light change through the day?">光线和声景会随时间变化吗？</span><svg><use href="#plus"/></svg></summary>
-        <p data-en="Choose adaptive light and sound for a breezy hillside in the morning, waves at midday and soft rain at night. Optional desktop warmth adds a subtle tint without changing hardware brightness.">开启「随光环境」，清晨是草坡上的风，午后是海湾的浪，入夜后转为细雨。还可以打开桌面柔光，让屏幕稍微偏暖，显示器硬件亮度保持不变。</p>
-      </details>
-      <details><summary><span data-en="Is there a subscription?">需要订阅吗？</span><svg><use href="#plus"/></svg></summary>
-        <p data-en="The web demo is free. The plan for Mac is a one-time purchase with an optional trial. The trial would end without an automatic charge.">网页体验免费。Mac 版计划采用一次买断，可先试用再决定是否购买，试用到期不会自动扣费。</p>
-      </details>
-    </div>
-  </div>
+<div class="wrap">
+<h2>常见问题</h2>
+<div class="questions">
+<details><summary><span>LumenEye 是什么？</span><svg><use href="#plus"></use></svg></summary>
+<p>LumenEye 是一款 Mac 菜单栏休息提醒应用。你可以趁 AI 生成回复时休息 35 秒，等到停下输入再收到提醒，或按固定间隔远眺。</p>
+</details>
+<details><summary><span>风景和声音能离线使用吗？</span><svg><use href="#plus"></use></svg></summary>
+<p>可以。Mac 版内置 11 张西西里实拍和 9 段来自世界各地的自然实录。选窗前雨，画面会切到陶尔米纳。选林间鸟鸣，看到的就是内布罗迪山林。网页试听需要网络。</p>
+</details>
+<details><summary><span>支持哪些 Mac？</span><svg><use href="#plus"></use></svg></summary>
+<p>Mac 版适用于 macOS 14 及以上系统，兼容 Apple Silicon 和 Intel。目前还在开发中，你可以先在电脑或手机浏览器里体验一次休息。</p>
+</details>
+<details><summary><span>必须开摄像头或使用 AI 吗？</span><svg><use href="#plus"></use></svg></summary>
+<p>不需要。经典定时和自然停顿可以独立使用。只有主动校准或开启眨眼识别时才需要相机，画面在本机实时处理，不保存。网页体验不调用摄像头。</p>
+</details>
+<details><summary><span>怎么知道 AI 已经回复了？</span><svg><use href="#plus"></use></svg></summary>
+<p>在「智能暂停」中连接 Codex 或 Claude Code。回合结束不代表任务一定成功。本地连接工具从任务事件中提取状态和会话标识，不保存提问或回复。ChatGPT、Claude 桌面端及 Chrome 的可选观察器需要辅助功能权限，识别可能有遗漏。网页仅模拟等候体验。</p>
+</details>
+<details><summary><span>开会、录屏时会被打断吗？</span><svg><use href="#plus"></use></svg></summary>
+<p>可在「智能暂停」中开启会议、视频播放、录屏和共享避让。识别取决于系统和应用提供的信号，也可在菜单栏手动暂停计时。</p>
+</details>
+<details><summary><span>光线和声景会随时间变化吗？</span><svg><use href="#plus"></use></svg></summary>
+<p>开启「随光环境」，清晨是草坡上的风，午后是海湾的浪，入夜后转为细雨。还可以打开桌面柔光，让屏幕稍微偏暖，显示器硬件亮度保持不变。</p>
+</details>
+<details><summary><span>需要订阅吗？</span><svg><use href="#plus"></use></svg></summary>
+<p>网页体验免费。Mac 版计划一次买断，无需订阅。</p>
+</details>
+</div>
+</div>
 </section>
 </main>
 <footer><div class="frame">
-  <a href="#home" class="brand"><svg><use href="#orbit"/></svg>LumenEye</a>
-  <span>© 2026 LumenEye</span>
-  <button data-open="credits" data-en="Photography & sound">摄影与声音来源</button>
-  <button data-open="privacy" data-en="Privacy">隐私说明</button>
+<a class="brand" href="#home"><svg><use href="#orbit"></use></svg>LumenEye</a>
+<span>© 2026 LumenEye</span>
+<button data-open="credits">摄影与声音来源</button>
+<a href="support/">使用与支持</a>
+<a href="privacy/">隐私政策</a>
 </div></footer>
-<audio id="sound" loop preload="none" playsinline></audio>
-<dialog class="panel" id="credits" aria-labelledby="credits-title">
-  <button class="close" data-close aria-label="关闭" data-label="Close"><svg><use href="#close"/></svg></button>
-  <h2 id="credits-title" data-en="Photography & sound">摄影与声音来源</h2>
-  <p data-en="Eleven photographs from Sicily, sourced from Unsplash and Wikimedia Commons. The scenery is paired with recordings made around the world.">十一张西西里实景摄影选自 Unsplash 和维基共享资源。画面配以世界各地的自然录音。</p>
-  <div class="photo-credit"><span id="credit-place"></span><strong id="credit-name"></strong><a id="credit-source" target="_blank" rel="noopener" data-en="Original photograph">查看原作</a></div>
-  <a href="media/Photography.txt" target="_blank" rel="noopener" data-en="Photography credits &amp; license">摄影作者与授权详情</a>
-  <p data-en="Recordings are licensed under CC BY 4.0 or CC0.">自然录音采用 CC BY 4.0 或 CC0 许可。</p>
-  <a href="media/FieldRecordings.txt" target="_blank" rel="noopener" data-en="Recording credits, edits & licenses">录音作者、制作和授权详情</a>
+<audio id="sound" loop="" playsinline="" preload="none"></audio>
+<dialog aria-labelledby="credits-title" class="panel" id="credits">
+<button aria-label="关闭" class="close" data-close=""><svg><use href="#close"></use></svg></button>
+<h2 id="credits-title">摄影与声音来源</h2>
+<p>十一张西西里实景摄影选自 Unsplash 和维基共享资源。画面配以世界各地的自然录音。</p>
+<div class="photo-credit"><span id="credit-place"></span><strong id="credit-name"></strong><a id="credit-source" rel="noopener" target="_blank">查看原作</a></div>
+<a href="media/Photography.txt" rel="noopener" target="_blank">摄影作者与授权详情</a>
+<p>自然录音采用 CC BY 4.0 或 CC0 许可。</p>
+<a href="media/FieldRecordings.txt" rel="noopener" target="_blank">录音作者、制作和授权详情</a>
 </dialog>
-<dialog class="panel" id="privacy" aria-labelledby="privacy-title">
-  <button class="close" data-close aria-label="关闭" data-label="Close"><svg><use href="#close"/></svg></button>
-  <h2 id="privacy-title" data-en="Privacy">隐私说明</h2>
-  <p data-en="The demo runs in your browser without camera, microphone or account access. The site uses no advertising trackers. Photos and audio are loaded from this site.">体验在浏览器中运行，不调用摄像头、麦克风，也不读取你的 AI 账户。页面没有广告追踪器，照片和录音均从本站加载。</p>
-  <p data-en="The app saves break history on your Mac. Calendar, camera and task integrations are optional. The AI connection cannot approve actions on your behalf.">应用将休息记录保存在 Mac 本机。日历、相机和任务连接都由你选择是否开启。AI 连接工具不能替你批准任何操作。</p>
-</dialog>
-<dialog id="practice" aria-labelledby="prompt">
-  <div class="practice-photo scene-photo"></div>
-  <div class="practice-top">
-    <a class="brand" href="#home" data-close><svg><use href="#orbit"/></svg>LumenEye</a>
-    <button class="close" data-close aria-label="结束体验" data-label="End demo"><svg><use href="#close"/></svg></button>
-  </div>
-  <div class="practice-main">
-    <div class="practice-name"></div>
-    <div class="clock"><svg viewBox="0 0 132 132"><circle cx="66" cy="66" r="64" pathLength="1"/><circle class="progress" cx="66" cy="66" r="64" pathLength="1"/></svg><span id="remaining"></span></div>
-    <h2 id="prompt" aria-live="polite" tabindex="-1" autofocus></h2>
-    <div class="stage" aria-hidden="true"></div>
-  </div>
-  <div class="practice-bottom">
-    <button id="guide-audio" aria-label="切换声音" data-label="Toggle sound"><svg><use href="#speaker"/></svg></button>
-    <button id="hold" aria-label="暂停" data-label="Pause"><svg><use href="#pause"/></svg></button>
-    <button id="finish" data-close data-en="Finish">结束体验</button>
-  </div>
-  <span id="practice-error" role="status"></span>
+<dialog aria-labelledby="prompt" id="practice">
+<div class="practice-photo scene-photo"></div>
+<div class="practice-top">
+<a class="brand" data-close="" href="#home"><svg><use href="#orbit"></use></svg>LumenEye</a>
+<button aria-label="结束体验" class="close" data-close=""><svg><use href="#close"></use></svg></button>
+</div>
+<div class="practice-main">
+<div class="practice-name"></div>
+<div class="clock"><svg viewbox="0 0 132 132"><circle cx="66" cy="66" pathlength="1" r="64"></circle><circle class="progress" cx="66" cy="66" pathlength="1" r="64"></circle></svg><span id="remaining"></span></div>
+<h2 aria-live="polite" autofocus="" id="prompt" tabindex="-1"></h2>
+<div aria-hidden="true" class="stage"></div>
+</div>
+<div class="practice-bottom">
+<button aria-label="切换声音" id="guide-audio"><svg><use href="#speaker"></use></svg></button>
+<button aria-label="暂停" id="hold"><svg><use href="#pause"></use></svg></button>
+<button data-close="" id="finish">结束体验</button>
+</div>
+<span id="practice-error" role="status"></span>
 </dialog>
 </body>
 </html>

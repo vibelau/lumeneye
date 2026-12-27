@@ -1,0 +1,19 @@
+# LumenEye for Mac
+
+> LumenEye is a Mac menu bar app that times eye breaks around typing pauses and AI tasks. Try a 35-second guided break with Sicilian views and nine nature sounds.
+
+The web demo simulates task events. The Mac app is in development. Its one-time purchase is planned. No subscription or automatic trial charges are active.
+
+## English
+- [Product and live demo](https://vibelau.github.io/lumeneye/en/)
+- [Setup, version history and support](https://vibelau.github.io/lumeneye/en/support/)
+- [Privacy](https://vibelau.github.io/lumeneye/en/privacy/)
+
+## 简体中文
+- [Mac 休息提醒和在线体验](https://vibelau.github.io/lumeneye/)
+- [使用、版本记录与支持](https://vibelau.github.io/lumeneye/support/)
+- [隐私政策](https://vibelau.github.io/lumeneye/privacy/)
+
+## Credits
+- [Sicilian photography](https://vibelau.github.io/lumeneye/media/Photography.txt)
+- [Field recordings from around the world](https://vibelau.github.io/lumeneye/media/FieldRecordings.txt)
