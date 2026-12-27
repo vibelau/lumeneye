@@ -41,11 +41,11 @@ support = [
 '在「设置 → 声音」点照片选一组声景。点右下角播放键可以试听 8 秒，保留原选择。听不到声音时，检查「启用声音」「短休时播放声景」和 Mac 输出音量。选「无背景声」可以只保留提示音。',
 'Select a photo under Settings → Sound to choose a scene. Use its play button for an eight-second preview without changing the selection. Check Enable sound, short-break ambience and Mac output volume if you hear nothing. Choose No ambience to keep cues only.'),
 ('Mac 版和网页有什么区别？','What can I do in the browser?',
-'网页免费演示 35 秒引导、照片与录音，AI 状态为模拟。Mac 客户端支持 macOS 14 或更高版本的 Apple Silicon 和 Intel Mac，可在本机定时、连接工具并离线使用声景。当前 Mac 版尚未公开发售。',
-'The free web demo offers a 35-second guide, photos and recordings. AI events are simulated. The Mac app supports Apple silicon and Intel Macs running macOS 14 or later, with local reminders, task connections and offline media. It is not on sale yet.'),
+'网页免费演示 35 秒引导、照片与录音，AI 状态为模拟。Mac 客户端支持 macOS 14 或更高版本的 Apple Silicon 和 Intel Mac，可在本机定时、连接工具并离线使用声景。Mac 版已提交 Apple 审核，尚未公开发售。',
+'The free web demo offers a 35-second guide, photos and recordings. AI events are simulated. The Mac app supports Apple silicon and Intel Macs running macOS 14 or later, with local reminders, task connections and offline media. The Mac app has been submitted to Apple for review and is not on sale yet.'),
 ('版本记录','Version history',
-'2026 年 12 月 27 日 · 0.6.2 开发版。新增 8 张西西里实拍，现有 11 张照片与 9 段自然声景联动。支持从声音或风景设置切换，覆盖眨眼除雾与离屏等候。',
-'December 27, 2026 · Development build 0.6.2. Eight more photographs bring the total to 11, paired with nine field recordings. Select a photo or sound to update the scene for blink breaks and AI waits.'),
+'2026 年 12 月 27 日 · Mac 版 1.0 已提交审核。11 张西西里照片与 9 段自然声景联动。支持从声音或风景设置切换，覆盖眨眼除雾与离屏等候。',
+'December 27, 2026 · Version 1.0 submitted to Apple for review. Eleven photographs of Sicily are paired with nine field recordings. Select a photo or sound to update the scene for blink breaks and AI waits.'),
 ('联系 LumenEye','Contact LumenEye',
 'LumenEye 由 LOLITA LTD 开发。请在项目维护者 vibelau 的 GitHub Issues 反馈。说明 macOS 版本、LumenEye 版本和复现步骤即可。问题公开可见，请不要上传含个人信息的截图、聊天或诊断文件。',
 'LumenEye is developed by LOLITA LTD. Contact the maintainer, vibelau, via GitHub Issues. Include your macOS version, LumenEye version and steps to reproduce the issue. Reports are public. Leave out private screenshots, conversations and diagnostic files.')]
@@ -74,6 +74,8 @@ def render(path,i,title,description,doc,graph):
     page={'@type':'WebPage','@id':link+'#page','name':title,'url':link,'description':description,'inLanguage':langs[i],'isPartOf':{'@id':url+'#site'},'about':{'@id':url+'#mac'}}
     site={'@type':'WebSite','@id':url+'#site','name':'LumenEye for Mac','url':url,'inLanguage':list(langs)}
     app={'@type':'SoftwareApplication','@id':url+'#mac','name':'LumenEye','alternateName':'LumenEye for Mac','url':address('',i),'description':descs[i],'applicationCategory':'ProductivityApplication','operatingSystem':'macOS 14+','processorRequirements':'Apple silicon or Intel','image':url+'media/preview.jpg','featureList':(['AI 等候','编程间隙','自然停顿','经典定时','离线自然声景'],['AI wait','Coding breaks','Natural pauses','Classic timer','Offline nature recordings'])[i],'sameAs':repo}
+    org = {'@type':'Organization', 'name':'LOLITA LTD', '@id':url+'#developer'}
+    site['publisher'] = app['publisher'] = org
     app['softwareHelp']={'@type':'WebPage','url':address('support/',i)}
     data=json.dumps({'@context':'https://schema.org','@graph':[site,app,page]+graph},ensure_ascii=False,indent=2)
     target=out/link.removeprefix(url)
@@ -128,7 +130,7 @@ for i,lang in enumerate(langs):
 
 > {descs[1]}
 
-The web demo simulates task events. The Mac app is in development. Its one-time purchase is planned. No subscription or automatic trial charges are active.
+The web demo simulates task events. LOLITA LTD has submitted LumenEye 1.0 for Mac App Store review. It is not on sale yet. Launch pricing for the first 30 days is US$9.99 in the United States and CNY 48 in mainland China. One-time purchase, no subscription.
 
 ## English
 - [Product and live demo]({url}en/)

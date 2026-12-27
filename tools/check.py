@@ -37,8 +37,11 @@ for link in links:
             assert dest.fragment in ids,dest.fragment
     graph=json.loads(html.select_one('script[type="application/ld+json"]').string)['@graph']
     assert {'SoftwareApplication','WebPage','WebSite'}<={e['@type'] for e in graph}
+    assert graph[1]['publisher']['name']=='LOLITA LTD'
     assert 'offers' not in graph[1]
     if path in ('','en/'):
+        assert html.select_one('#pricing [data-practice=quick]')
+        assert ('已提交审核' if lang=='zh-CN' else 'Submitted for review') in html.get_text()
         faqs=graph[-1]['mainEntity']
         assert len(faqs)==len(html.select('#faq details'))==8
         for faq,d in zip(faqs,html.select('#faq details')):

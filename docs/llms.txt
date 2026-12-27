@@ -2,7 +2,7 @@
 
 > LumenEye is a Mac menu bar app that times eye breaks around typing pauses and AI tasks. Try a 35-second guided break with Sicilian views and nine nature sounds.
 
-The web demo simulates task events. The Mac app is in development. Its one-time purchase is planned. No subscription or automatic trial charges are active.
+The web demo simulates task events. LOLITA LTD has submitted LumenEye 1.0 for Mac App Store review. It is not on sale yet. Launch pricing for the first 30 days is US$9.99 in the United States and CNY 48 in mainland China. One-time purchase, no subscription.
 
 ## English
 - [Product and live demo](https://vibelau.github.io/lumeneye/en/)

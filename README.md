@@ -16,18 +16,18 @@ LumenEye 是一款 Mac 菜单栏休息提醒应用。把等 AI 回复、等编�
 
 | 场景 | LumenEye 的提醒方式 |
 | --- | --- |
-| AI 等候 | 连接 Codex 或 Claude Code 后，在生成回复时休息。回复就绪或需要审批时，听提示音回来。 |
+| AI 等候 | 连接 Codex 或 Claude Code 后，在生成回复时休息。收到回合结束或审批事件时，听提示音回来。 |
 | 编程间隙 | 休息到点后，等到任务开始或接入的命令持续运行，再发出邀请。 |
 | 自然停顿 | 等你停下输入、滚动和拖拽，再轻声提醒。 |
 | 经典定时 | 从每 20 分钟远眺 20 秒开始，按习惯调整时长。 |
 
-Mac 版正在开发中，适用于 macOS 14 及以上版本，支持 Apple Silicon 和 Intel。这个仓库包含公开体验页。桌面应用源码和安装包未公开。
+LOLITA LTD 已将 Mac 版 1.0 提交 Apple 审核，尚未发售。适用于 macOS 14 及以上版本，支持 Apple Silicon 和 Intel。这个仓库包含公开体验页。桌面应用源码和安装包未公开。
 
 [查看休息方式](https://vibelau.github.io/lumeneye/#modes)　·　[常见问题](https://vibelau.github.io/lumeneye/#faq)　·　[反馈体验](https://github.com/vibelau/lumeneye/issues)
 
 ## English
 
-LumenEye is a Mac menu bar app that finds moments to rest your eyes while you wait for an AI reply or a build to finish. [Try a 35-second guided break](https://vibelau.github.io/lumeneye/en/) or [listen to field recordings](https://vibelau.github.io/lumeneye/en/#listen). Choose a view to pair a Sicilian landscape with a field recording from around the world. The web demo simulates task events and needs no camera, microphone or sign-in. The Mac app is still in development.
+LumenEye is a Mac menu bar app that finds moments to rest your eyes while you wait for an AI reply or a build to finish. [Try a 35-second guided break](https://vibelau.github.io/lumeneye/en/) or [listen to field recordings](https://vibelau.github.io/lumeneye/en/#listen). Choose a view to pair a Sicilian landscape with a field recording from around the world. The web demo simulates task events and needs no camera, microphone or sign-in. LOLITA LTD has submitted version 1.0 for Mac App Store review. It is not on sale yet.
 
 [使用与支持](https://vibelau.github.io/lumeneye/support/) · [隐私政策](https://vibelau.github.io/lumeneye/privacy/) · [Support](https://vibelau.github.io/lumeneye/en/support/) · [Privacy](https://vibelau.github.io/lumeneye/en/privacy/)
 
